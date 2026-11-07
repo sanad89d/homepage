@@ -190,19 +190,19 @@ const linksRows = [
   { href: "https://apkaward.com/", text: "Apkaward" },
   { href: "https://an1.com/tags/mods/", text: "An1" },
 
-  { href: "https://psa.wf/", text: "PSA" },
+  { href: "https://psa.rip/", text: "PSA" },
   { href: "https://pahe.ink/", text: "Pahe" },
   { href: "https://www.yourserie.com/", text: "Yourserie" },
   { href: "https://rlsbb.ru/", text: "ResleaseBB" },
 
-  { href: "https://e11.extraflix.mobi/", text: "Extraflix" },
-  { href: "https://d3.downloadhub.tw/", text: "DownloadHub" },
+  { href: "https://e13.extraflix.mobi/", text: "Extraflix" },
+  { href: "https://d4.downloadhub.tw/", text: "DownloadHub" },
   { href: "https://1desiremovies.lat/", text: "DesireMovies" },
   { href: "https://cinevood.net/", text: "Cinevood" },
 
-  { href: "https://ssrmovies.garden/", text: "SSRMovies" },
-  { href: "https://new10.hdhub4u.cl/", text: "HDHub4u" },
-  { href: "https://www.1tamilmv.style/", text: "TamilMV" },
+  { href: "https://new1.ssrmovies.page/", text: "SSRMovies" },
+  { href: "https://new12.hdhub4u.cl/", text: "HDHub4u" },
+  { href: "https://www.1tamilmv.io/", text: "TamilMV" },
   { href: "https://yts.bz/", text: "YTS" },
 
   { href: "https://www.desitv.to/", text: "DesiTV" },
