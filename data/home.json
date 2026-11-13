@@ -1,0 +1,1685 @@
+{
+ "updated": "2026-11-12 05:38 UTC",
+ "links": [
+  {
+   "h": "https://accounts.google.com/signin/v2/identifier?service=mail",
+   "t": "Gmail",
+   "i": "icons/4b73253fa4ba.png"
+  },
+  {
+   "h": "https://outlook.live.com/owa/",
+   "t": "Outlook",
+   "i": "icons/f72f44e3c3f7.png"
+  },
+  {
+   "h": "https://mail.yahoo.com/",
+   "t": "Yahoo",
+   "i": "icons/04805fd4146a.png"
+  },
+  {
+   "h": "https://mail.rediff.com/cgi-bin/login.cgi",
+   "t": "Reddit",
+   "i": "icons/c17a2946429e.png"
+  },
+  {
+   "h": "https://account.proton.me/mail",
+   "t": "Proton",
+   "i": "icons/450510f58c59.png"
+  },
+  {
+   "h": "https://app.tuta.com/login",
+   "t": "Tuta",
+   "i": "icons/e89c03e7755e.png"
+  },
+  {
+   "h": "https://www.mailo.com/",
+   "t": "Mailo",
+   "i": "icons/4b32c26eb30f.png"
+  },
+  {
+   "h": "https://atomicmail.io/",
+   "t": "Atomic",
+   "i": "icons/c33018bf94cb.png"
+  },
+  {
+   "h": "https://www.zoho.com/mail/",
+   "t": "Zoho",
+   "i": "icons/3942a4e8fa60.png"
+  },
+  {
+   "h": "https://www.startmail.com/",
+   "t": "Startmail",
+   "i": "icons/515dbf0faa1d.png"
+  },
+  {
+   "h": "https://disroot.org/en",
+   "t": "Disroot",
+   "i": "icons/4cd749f6fea7.png"
+  },
+  {
+   "h": "https://pissmail.com/login.php",
+   "t": "Pissmail",
+   "i": "icons/c72513fdd9cf.png"
+  },
+  {
+   "h": "https://www.youtube.com/",
+   "t": "Youtube",
+   "i": "icons/ab3201c61032.png"
+  },
+  {
+   "h": "https://odysee.com/",
+   "t": "Odysee",
+   "i": "icons/ceefafa26525.png"
+  },
+  {
+   "h": "https://api.invidious.io/",
+   "t": "Invidious",
+   "i": "icons/d23ac188dd63.png"
+  },
+  {
+   "h": "https://youtube4kdownloader.com/en66/",
+   "t": "YoutubeDownloader",
+   "i": "icons/18a47f624db9.png"
+  },
+  {
+   "h": "https://searx.space/",
+   "t": "Searx",
+   "i": "icons/3a341f4ce0c1.png"
+  },
+  {
+   "h": "https://search.brave.com/",
+   "t": "Brave",
+   "i": "icons/e7f4271281c4.png"
+  },
+  {
+   "h": "https://duckduckgo.com/",
+   "t": "DuckDuckGo",
+   "i": "icons/afb1343ad1b1.png"
+  },
+  {
+   "h": "https://www.startpage.com/",
+   "t": "StartPage",
+   "i": "icons/853e899700ec.png"
+  },
+  {
+   "h": "https://temp-mail.org/en/",
+   "t": "TempMail",
+   "i": "icons/1b91b672fd14.png"
+  },
+  {
+   "h": "https://temporarymail.com/en/",
+   "t": "TemporaryMail",
+   "i": "icons/e40938bc0f18.png"
+  },
+  {
+   "h": "https://getnada.com/",
+   "t": "DisposableEmail",
+   "i": "icons/324bf98d42db.png"
+  },
+  {
+   "h": "https://generator.email/",
+   "t": "GenerateEmail",
+   "i": "icons/b1703f2e1ddb.png"
+  },
+  {
+   "h": "https://123apps.com/",
+   "t": "WebApps",
+   "i": "icons/06bb8db7735e.png"
+  },
+  {
+   "h": "https://www.online-convert.com/",
+   "t": "Online Convert",
+   "i": "icons/ae39319ebbcf.png"
+  },
+  {
+   "h": "https://www.photopea.com/",
+   "t": "Photopea",
+   "i": "icons/f941fb270053.png"
+  },
+  {
+   "h": "https://www.vectorpea.com/",
+   "t": "Vectorpea",
+   "i": "icons/c353565fba9a.png"
+  },
+  {
+   "h": "https://pixlr.com/remove-background/",
+   "t": "RemoveBG",
+   "i": "icons/5112bff499f0.png"
+  },
+  {
+   "h": "https://www.photoroom.com/tools",
+   "t": "Photoroom",
+   "i": "icons/03ea8b8ed9a1.png"
+  },
+  {
+   "h": "https://cleanup.pictures/",
+   "t": "Cleanup",
+   "i": "icons/65e273c9aab0.png"
+  },
+  {
+   "h": "https://www.pixelcut.ai/tools",
+   "t": "Pixelcut",
+   "i": "icons/2f8f4f5b797f.png"
+  },
+  {
+   "h": "https://www.dwservice.net/",
+   "t": "DWService",
+   "i": "icons/6cb4a22f58be.png"
+  },
+  {
+   "h": "https://rustdesk.com/web/",
+   "t": "RustDesk",
+   "i": "icons/0c029db19d1a.png"
+  },
+  {
+   "h": "https://www.speedtest.net/",
+   "t": "SpeedTest",
+   "i": "icons/c92b3eea0807.png"
+  },
+  {
+   "h": "https://monkeytype.com/",
+   "t": "MonkeyType",
+   "i": "icons/b82604b8023e.png"
+  },
+  {
+   "h": "https://vscode.dev/",
+   "t": "vscode",
+   "i": "icons/f2102601b09e.png"
+  },
+  {
+   "h": "https://itselftools.com/",
+   "t": "ItSelfTools",
+   "i": "icons/12c42e560d38.png"
+  },
+  {
+   "h": "https://invoice-generator.com/",
+   "t": "Invoice generator",
+   "i": "icons/2bf5c658ce47.png"
+  },
+  {
+   "h": "https://z-library.sk/",
+   "t": "Ebooks",
+   "i": "icons/46513d514460.png"
+  },
+  {
+   "h": "http://wallpaperswide.com/",
+   "t": "Wallpapers Wide",
+   "i": "icons/181a6f81e0ee.png"
+  },
+  {
+   "h": "https://hdqwalls.com/",
+   "t": "HDQwalls",
+   "i": "icons/765b9e33e5f0.png"
+  },
+  {
+   "h": "https://wallhaven.cc/",
+   "t": "Wallhaven",
+   "i": "icons/e3e1c82e290c.png"
+  },
+  {
+   "h": "https://www.deviantart.com/",
+   "t": "Deviantart",
+   "i": "icons/9790cedd317f.png"
+  },
+  {
+   "h": "https://send-anywhere.com/",
+   "t": "Send Anywhere",
+   "i": "icons/e0b7e659077e.png"
+  },
+  {
+   "h": "https://github.com/timvisee/send-instances/tree/master?tab=readme-ov-file#instances",
+   "t": "Send",
+   "i": "icons/99cd2175108d.png"
+  },
+  {
+   "h": "https://wetransfer.com/",
+   "t": "WeTransfer",
+   "i": "icons/eb9bd395d134.png"
+  },
+  {
+   "h": "https://pairdrop.net/",
+   "t": "PairDrop",
+   "i": "icons/4fc7c2c55c44.png"
+  },
+  {
+   "h": "https://transfer.it/start",
+   "t": "Transfer",
+   "i": "icons/150c89939304.png"
+  },
+  {
+   "h": "https://privacysafe.locker/",
+   "t": "Privacysafe",
+   "i": "icons/1a137a1a8ad9.png"
+  },
+  {
+   "h": "https://mazanoke.com/",
+   "t": "Mazanoke",
+   "i": "icons/2ece0e9601b0.png"
+  },
+  {
+   "h": "https://www.openleaf.xyz/info",
+   "t": "Openleaf",
+   "i": "icons/bd3ce142ddf6.png"
+  },
+  {
+   "h": "https://www.flipkart.com/",
+   "t": "Flipkart",
+   "i": "icons/399ffecafe53.png"
+  },
+  {
+   "h": "https://www.amazon.in/",
+   "t": "Amazon",
+   "i": "icons/9911c9768ee5.png"
+  },
+  {
+   "h": "https://www.cashify.in/",
+   "t": "Cashify",
+   "i": "icons/10abf0d4d674.png"
+  },
+  {
+   "h": "https://www.controlz.world/store",
+   "t": "Controlz",
+   "i": "icons/1703305ce80c.png"
+  },
+  {
+   "h": "https://pdfcandy.com/tools.html",
+   "t": "PDF Candy",
+   "i": "icons/b51d43e58a41.png"
+  },
+  {
+   "h": "https://www.sejda.com/pdf-editor",
+   "t": "PDF Editor",
+   "i": "icons/982061b3be34.png"
+  },
+  {
+   "h": "https://pdf.to/",
+   "t": "PDF To",
+   "i": "icons/11935470a012.png"
+  },
+  {
+   "h": "https://www.ilovepdf.com/",
+   "t": "I Love PDF",
+   "i": "icons/0cea4fac12c9.png"
+  },
+  {
+   "h": "https://stirling.com/app/",
+   "t": "Stirlingpdf",
+   "i": "icons/7edcd6d1f714.png"
+  },
+  {
+   "h": "https://www.i2pdf.com/",
+   "t": "I2pdf",
+   "i": "icons/c16eed8d7e7f.png"
+  },
+  {
+   "h": "https://www.printfriendly.com/",
+   "t": "Printfriendly",
+   "i": "icons/572a70414453.png"
+  },
+  {
+   "h": "https://www.chatpdf.com/",
+   "t": "Chatpdf",
+   "i": "icons/205044e9d34d.png"
+  },
+  {
+   "h": "https://www.listennotes.com/",
+   "t": "Podcast",
+   "i": "icons/eda8b5db384e.png"
+  },
+  {
+   "h": "https://web.whatsapp.com/",
+   "t": "WhatsApp Web",
+   "i": "icons/2b2bc801c8c4.png"
+  },
+  {
+   "h": "https://messages.google.com/web/welcome",
+   "t": "Messages",
+   "i": "icons/53a53d326737.png"
+  },
+  {
+   "h": "https://meet.jit.si/",
+   "t": "Jitsi",
+   "i": "icons/d48e6c427a58.png"
+  },
+  {
+   "h": "https://www.virustotal.com/gui/home/upload",
+   "t": "VirusTotal",
+   "i": "icons/4a10e9fb9db6.png"
+  },
+  {
+   "h": "https://virusscan.jotti.org/en-US/scan-file",
+   "t": "VirusScanner",
+   "i": "icons/b6eb19408007.png"
+  },
+  {
+   "h": "https://downforeveryoneorjustme.com/",
+   "t": "Down For",
+   "i": "icons/ab9082ce7066.png"
+  },
+  {
+   "h": "https://downdetector.in/",
+   "t": "Downdetector",
+   "i": "icons/21bcb6406fe5.png"
+  },
+  {
+   "h": "https://github.com/StevenBlack/hosts",
+   "t": "Hosts",
+   "i": "icons/99cd2175108d.png"
+  },
+  {
+   "h": "https://privacy.sexy/",
+   "t": "Privacy",
+   "i": "icons/2b5433c8e8bd.png"
+  },
+  {
+   "h": "https://farside.link/",
+   "t": "Farside",
+   "i": "icons/416d715ea377.png"
+  },
+  {
+   "h": "https://alternativeto.net/",
+   "t": "AlternativeTo",
+   "i": "icons/27055deefb54.png"
+  },
+  {
+   "h": "https://github.com/Sycnex/Windows10Debloater",
+   "t": "Sycnex Script",
+   "i": "icons/99cd2175108d.png"
+  },
+  {
+   "h": "https://github.com/ChrisTitusTech/winutil",
+   "t": "ChrisTitus Script",
+   "i": "icons/99cd2175108d.png"
+  },
+  {
+   "h": "https://wpd.app/",
+   "t": "WPD",
+   "i": "icons/462282a377bb.png"
+  },
+  {
+   "h": "https://massgrave.dev/",
+   "t": "MAS",
+   "i": "icons/c2af0d872f23.png"
+  },
+  {
+   "h": "https://winstall.app/",
+   "t": "Winstall",
+   "i": "icons/37c8b109e4d1.png"
+  },
+  {
+   "h": "https://www.oo-software.com/en/shutup10",
+   "t": "ShutUp",
+   "i": "icons/615b9603b449.png"
+  },
+  {
+   "h": "https://www.fosshub.com/",
+   "t": "Fosshub",
+   "i": "icons/2bfe1805fd50.png"
+  },
+  {
+   "h": "https://www.sordum.org/",
+   "t": "Sordum",
+   "i": "icons/b1d5d8d064a1.png"
+  },
+  {
+   "h": "https://unblock-it.com/",
+   "t": "Unblockit",
+   "i": "icons/3a893c17954c.png"
+  },
+  {
+   "h": "https://siteunblocked.info/",
+   "t": "Site Unblocked",
+   "i": "icons/812797a0bc64.png"
+  },
+  {
+   "h": "https://www.pdfdrive.com/",
+   "t": "PDF Drive",
+   "i": "icons/b4dcc5f1412b.png"
+  },
+  {
+   "h": "https://www.sci-hub.pub/",
+   "t": "SciHub",
+   "i": "icons/85df2dd9f4b0.png"
+  },
+  {
+   "h": "https://portableapps.com/apps",
+   "t": "PortableApps",
+   "i": "icons/472db2f644ac.png"
+  },
+  {
+   "h": "https://portapps.io/apps/",
+   "t": "PortApps",
+   "i": "icons/dfd8460a7017.png"
+  },
+  {
+   "h": "https://portableappz.blogspot.com/",
+   "t": "PortableAppz",
+   "i": "icons/0514a9e8dcc1.png"
+  },
+  {
+   "h": "https://www.fcportables.com/",
+   "t": "FCPortables",
+   "i": "icons/11b32bb52ca8.png"
+  },
+  {
+   "h": "https://nextdns.io/",
+   "t": "NextDNS",
+   "i": "icons/e897f1ea26d2.png"
+  },
+  {
+   "h": "https://www.privacytools.io/",
+   "t": "PrivacyTools",
+   "i": "icons/acc440748186.png"
+  },
+  {
+   "h": "https://www.privacyguides.org/",
+   "t": "PrivacyGuides",
+   "i": "icons/ab2fbebe1bc2.png"
+  },
+  {
+   "h": "https://exodus-privacy.eu.org/en/",
+   "t": "Exodus",
+   "i": "icons/10cdb3b868b0.png"
+  },
+  {
+   "h": "https://f-droid.org/en/packages/",
+   "t": "F-Droid",
+   "i": "icons/d13a9738a9b7.png"
+  },
+  {
+   "h": "https://www.app-sales.net/",
+   "t": "AppSales",
+   "i": "icons/3a4b1d478489.png"
+  },
+  {
+   "h": "https://github.com/FossifyOrg",
+   "t": "Fossify",
+   "i": "icons/99cd2175108d.png"
+  },
+  {
+   "h": "https://grayjay.app/",
+   "t": "Grayjay",
+   "i": "icons/3d4849f9abea.png"
+  },
+  {
+   "h": "https://endoflife.date/",
+   "t": "Endoflife",
+   "i": "icons/1cf9f9cf0349.png"
+  },
+  {
+   "h": "https://tosdr.org/en",
+   "t": "Tosdr",
+   "i": "icons/3effc3d91169.png"
+  },
+  {
+   "h": "https://libredirect.manerakai.com/",
+   "t": "Libredirect",
+   "i": "icons/43d0baac9c56.png"
+  },
+  {
+   "h": "https://haveibeenpwned.com/",
+   "t": "Haveibeenpwned",
+   "i": "icons/d97e5558c561.png"
+  },
+  {
+   "h": "https://languagetool.org/",
+   "t": "LanguageTool",
+   "i": "icons/6945a2c22d53.png"
+  },
+  {
+   "h": "https://www.gingersoftware.com/grammarcheck",
+   "t": "Gingersoftware",
+   "i": "icons/7789271179c9.png"
+  },
+  {
+   "h": "https://www.grammarly.com/grammar-check",
+   "t": "Grammarly",
+   "i": "icons/f2d6a23275af.png"
+  },
+  {
+   "h": "https://prowritingaid.com/grammar-checker",
+   "t": "Prowritingaid",
+   "i": "icons/767101f7c810.png"
+  },
+  {
+   "h": "https://www.qrcode-monkey.com/",
+   "t": "QRCode",
+   "i": "icons/3bdee0268802.png"
+  },
+  {
+   "h": "https://scanova.io/qr-code-generator/",
+   "t": "Scanova",
+   "i": "icons/85450614fae1.png"
+  },
+  {
+   "h": "https://www.qrstuff.com/",
+   "t": "Qrstuff",
+   "i": "icons/a1d1b69a584e.png"
+  },
+  {
+   "h": "https://qrfy.com/",
+   "t": "Qrfy",
+   "i": "icons/c31924b2b120.png"
+  },
+  {
+   "h": "https://ipintel.vercel.app/",
+   "t": "Ipintel",
+   "i": "icons/0fb6578e366c.png"
+  },
+  {
+   "h": "https://dnschecker.org/all-tools.php",
+   "t": "Dnschecker",
+   "i": "icons/8580cd0fd1c7.png"
+  },
+  {
+   "h": "https://www.urlvoid.com/",
+   "t": "Urlvoid",
+   "i": "icons/393d23008abf.png"
+  },
+  {
+   "h": "https://browserleaks.com/",
+   "t": "BrowserLeaks",
+   "i": "icons/9c129e49b54c.png"
+  },
+  {
+   "h": "https://web-check.xyz/",
+   "t": "WebCheck",
+   "i": "icons/a1574760056b.png"
+  },
+  {
+   "h": "https://www.scamadviser.com/",
+   "t": "Scamadviser",
+   "i": "icons/833096f7c248.png"
+  },
+  {
+   "h": "https://www.scamvoid.net/",
+   "t": "Scamvoid",
+   "i": "icons/5de1e455390a.png"
+  },
+  {
+   "h": "https://gridinsoft.com/website-reputation-checker",
+   "t": "Gridinsoft",
+   "i": "icons/393f2e689ee7.png"
+  },
+  {
+   "h": "https://dub.co/",
+   "t": "Dub",
+   "i": "icons/7d588e3b21d3.png"
+  },
+  {
+   "h": "https://t.ly/",
+   "t": "T.ly",
+   "i": "icons/59a0c7ebf07e.png"
+  },
+  {
+   "h": "https://www.temporary-url.com/",
+   "t": "Temporary url",
+   "i": "icons/5d28e0572177.png"
+  },
+  {
+   "h": "https://throw-me.vercel.app/",
+   "t": "Throw me",
+   "i": "icons/493ac4f70fe5.png"
+  },
+  {
+   "h": "https://shorturl.com/",
+   "t": "Shorturl",
+   "i": "icons/5b07eb453883.png"
+  },
+  {
+   "h": "https://www.shorturl.at/",
+   "t": "Shorturl",
+   "i": "icons/aa3c22782b1f.png"
+  },
+  {
+   "h": "https://unshorten.it/",
+   "t": "Unshorten",
+   "i": "icons/c029202d3703.png"
+  },
+  {
+   "h": "https://wheregoes.com/",
+   "t": "Wheregoes",
+   "i": "icons/b33aa7f36fb4.png"
+  },
+  {
+   "h": "https://www.screenshotmachine.com/",
+   "t": "Screenshotmachine",
+   "i": "icons/e91af85bec83.png"
+  },
+  {
+   "h": "https://brokenlinkcheck.com/",
+   "t": "Brokenlinkcheck",
+   "i": "icons/410f337555f7.png"
+  },
+  {
+   "h": "https://www.deadlinkchecker.com/",
+   "t": "Deadlinkchecker",
+   "i": "icons/a2c72836b8db.png"
+  },
+  {
+   "h": "https://www.drlinkcheck.com/",
+   "t": "Drlinkcheck",
+   "i": "icons/0d9b4d96b04a.png"
+  },
+  {
+   "h": "https://beebom.com/",
+   "t": "Beebom",
+   "i": "icons/79f3c3080ef5.png"
+  },
+  {
+   "h": "https://techwiser.com/",
+   "t": "Techwiser",
+   "i": "icons/9f3943d30260.png"
+  },
+  {
+   "h": "https://www.ghacks.net/",
+   "t": "gHacks",
+   "i": "icons/b5a8ad3a9cdd.png"
+  },
+  {
+   "h": "https://news.ycombinator.com/",
+   "t": "Hacker News",
+   "i": "icons/96c849b03aef.png"
+  },
+  {
+   "h": "https://techmeme.com/",
+   "t": "Techmeme",
+   "i": "icons/85321a62cbdb.png"
+  },
+  {
+   "h": "https://gadgets360.com/news",
+   "t": "Gadgets360",
+   "i": "icons/c1b9ba2e246e.png"
+  },
+  {
+   "h": "https://www.digit.in/news/",
+   "t": "Digit",
+   "i": "icons/059e2d689cd4.png"
+  },
+  {
+   "h": "https://inshorts.com/en/read/technology",
+   "t": "InShorts",
+   "i": "icons/2e8d981181c3.png"
+  },
+  {
+   "h": "https://techurls.com/",
+   "t": "Techurls",
+   "i": "icons/95c987658e60.png"
+  },
+  {
+   "h": "https://newsv2.com/live",
+   "t": "Newsv2",
+   "i": "icons/d9b9ff94ac19.png"
+  },
+  {
+   "h": "https://convertall-web.bellz.org/",
+   "t": "Convertall",
+   "i": "icons/cb13fd8c50f1.png"
+  },
+  {
+   "h": "https://copychar.cc/",
+   "t": "Copychar",
+   "i": "icons/dff835ea9d5b.png"
+  },
+  {
+   "h": "https://songspk.com.se/",
+   "t": "songspk",
+   "i": "icons/38c3c5ab4ceb.png"
+  },
+  {
+   "h": "https://pagalall.com/",
+   "t": "PagalNew",
+   "i": "icons/ca5408c6c37c.png"
+  },
+  {
+   "h": "https://koshalworld.com/",
+   "t": "KoshalWorld",
+   "i": "icons/ca037fc9cdf3.png"
+  },
+  {
+   "h": "https://www.tunefind.com/",
+   "t": "Tunefind",
+   "i": "icons/87af4e5b1461.png"
+  },
+  {
+   "h": "https://apk4free.net/",
+   "t": "Apk4Free",
+   "i": "icons/b5f4caf27706.png"
+  },
+  {
+   "h": "https://a2zapk.dev/",
+   "t": "A2zapk",
+   "i": "icons/a9c5d95b5f5e.png"
+  },
+  {
+   "h": "https://apkaward.com/",
+   "t": "Apkaward",
+   "i": "icons/015eb1c77f74.png"
+  },
+  {
+   "h": "https://an1.com/tags/mods/",
+   "t": "An1",
+   "i": "icons/0060588e39a9.png"
+  },
+  {
+   "h": "https://psa.rip/",
+   "t": "PSA",
+   "i": "icons/f1ca9aee61a7.png"
+  },
+  {
+   "h": "https://pahe.ink/",
+   "t": "Pahe",
+   "i": "icons/75827988cf86.png"
+  },
+  {
+   "h": "https://www.yourserie.com/",
+   "t": "Yourserie",
+   "i": "icons/bc1f4d980fe6.png"
+  },
+  {
+   "h": "https://rlsbb.ru/",
+   "t": "ResleaseBB",
+   "i": "icons/6970468db24c.png"
+  },
+  {
+   "h": "https://e13.extraflix.mobi/",
+   "t": "Extraflix",
+   "i": "icons/3c28e5c62446.png"
+  },
+  {
+   "h": "https://d4.downloadhub.tw/",
+   "t": "DownloadHub",
+   "i": "icons/b4f5e65e745c.png"
+  },
+  {
+   "h": "https://1desiremovies.lat/",
+   "t": "DesireMovies",
+   "i": "icons/1e5c11635ec5.png"
+  },
+  {
+   "h": "https://cinevood.net/",
+   "t": "Cinevood",
+   "i": "icons/ffa1a3cfaf68.png"
+  },
+  {
+   "h": "https://new1.ssrmovies.page/",
+   "t": "SSRMovies",
+   "i": "icons/33e86f8ad124.png"
+  },
+  {
+   "h": "https://new12.hdhub4u.cl/",
+   "t": "HDHub4u",
+   "i": "icons/e7889b85e5ac.png"
+  },
+  {
+   "h": "https://www.1tamilmv.io/",
+   "t": "TamilMV",
+   "i": "icons/427287e10321.png"
+  },
+  {
+   "h": "https://yts.bz/",
+   "t": "YTS",
+   "i": "icons/ef95a6b65362.png"
+  },
+  {
+   "h": "https://www.desitv.to/",
+   "t": "DesiTV",
+   "i": "icons/83bc3eabf454.png"
+  },
+  {
+   "h": "https://parineeti.su/",
+   "t": "Parineeti",
+   "i": "icons/414cfd968915.png"
+  },
+  {
+   "h": "https://www.desi-serials.to/",
+   "t": "DesiSerials",
+   "i": "icons/eb99dba57a04.png"
+  },
+  {
+   "h": "https://yodesi-online.com/",
+   "t": "YoDesi",
+   "i": "icons/3ef2b626c889.png"
+  },
+  {
+   "h": "https://www.imdb.com/",
+   "t": "IMDb",
+   "i": "icons/57f1ea5a152c.png"
+  },
+  {
+   "h": "https://www.justwatch.com/in",
+   "t": "JustWatch",
+   "i": "icons/03509fd9a475.png"
+  },
+  {
+   "h": "https://mdblist.com/",
+   "t": "MDBList",
+   "i": "icons/4c4c30297e1b.png"
+  },
+  {
+   "h": "https://www.metacritic.com/",
+   "t": "Metacritic",
+   "i": "icons/c79f38c569b7.png"
+  },
+  {
+   "h": "https://reelgood.com/",
+   "t": "Reelgood",
+   "i": "icons/4bad1875be64.png"
+  },
+  {
+   "h": "https://www.rottentomatoes.com/",
+   "t": "Rotten Tomatoes",
+   "i": "icons/1b8262b6ab57.png"
+  },
+  {
+   "h": "https://thetvdb.com/",
+   "t": "TheTVDB",
+   "i": "icons/12a572c24a4c.png"
+  },
+  {
+   "h": "https://www.themoviedb.org/",
+   "t": "TMDb",
+   "i": "icons/50fe49d7238e.png"
+  },
+  {
+   "h": "https://fmhy.pages.dev/",
+   "t": "fmhy",
+   "i": "icons/b54b653a6dce.png"
+  },
+  {
+   "h": "http://fmhy.pages.dev/downloading#software-sites",
+   "t": "Windows",
+   "i": "icons/b54b653a6dce.png"
+  },
+  {
+   "h": "https://fmhy.pages.dev/linux-macos#linux-guides",
+   "t": "Linux",
+   "i": "icons/b54b653a6dce.png"
+  },
+  {
+   "h": "https://fmhy.pages.dev/linux-macos#software-sites-1",
+   "t": "Mac",
+   "i": "icons/b54b653a6dce.png"
+  },
+  {
+   "h": "https://subdl.com/",
+   "t": "Subdl",
+   "i": "icons/cc8c3afff491.png"
+  },
+  {
+   "h": "https://www.addic7ed.com/",
+   "t": "Addic7ed",
+   "i": "icons/81d52bebd8e5.png"
+  },
+  {
+   "h": "https://yts-subs.com/",
+   "t": "YTS-Subs",
+   "i": "icons/1226b15ad3e7.png"
+  },
+  {
+   "h": "https://yifysubtitles.ch/",
+   "t": "YIYF Subtitles",
+   "i": "icons/0f663bfa3df5.png"
+  },
+  {
+   "h": "https://www.skidrowreloaded.com/",
+   "t": "Skidrow Reloaded",
+   "i": "icons/55787b414383.png"
+  },
+  {
+   "h": "https://pcgamestorrents.com/",
+   "t": "PCGames",
+   "i": "icons/7a071e59a44e.png"
+  },
+  {
+   "h": "https://steamunlocked.org/",
+   "t": "Steam Unlocked",
+   "i": "icons/41e2a08b2fca.png"
+  },
+  {
+   "h": "https://rezi.one/",
+   "t": "Rezi",
+   "i": "icons/6f3f9d4c6f6e.png"
+  },
+  {
+   "h": "https://store.epicgames.com/en-US/",
+   "t": "Epic Games",
+   "i": "icons/fc8b6d3f721a.png"
+  },
+  {
+   "h": "https://store.steampowered.com/",
+   "t": "Steam",
+   "i": "icons/afe840c0bb42.png"
+  },
+  {
+   "h": "https://www.gog.com/",
+   "t": "GOG",
+   "i": "icons/cf7e3865a775.png"
+  },
+  {
+   "h": "https://www.humblebundle.com/store",
+   "t": "Humble Bundle",
+   "i": "icons/dcf561fa8dad.png"
+  },
+  {
+   "h": "https://controllertest.org/",
+   "t": "Controllertest",
+   "i": "icons/38e5cf379d97.png"
+  },
+  {
+   "h": "https://keyboard-tester.com/",
+   "t": "Keyboard tester",
+   "i": "icons/d9b7e3f2c1ba.png"
+  },
+  {
+   "h": "https://hardwaretester.com/",
+   "t": "Hardwaretester",
+   "i": "icons/866fc14481de.png"
+  },
+  {
+   "h": "https://gamepadchecker.com/",
+   "t": "Gamepadchecker",
+   "i": "icons/92a76ffac918.png"
+  },
+  {
+   "h": "https://www.balena.io/etcher/",
+   "t": "Etcher",
+   "i": "icons/ca9269babf07.png"
+  },
+  {
+   "h": "https://rufus.ie/en/",
+   "t": "Rufus",
+   "i": "icons/dea50dbb7233.png"
+  },
+  {
+   "h": "https://www.ventoy.net/en/index.html",
+   "t": "Ventoy",
+   "i": "icons/9f3a74de5810.png"
+  },
+  {
+   "h": "https://iventoy.com/en/index.html",
+   "t": "iVentoy",
+   "i": "icons/321e82d43262.png"
+  },
+  {
+   "h": "https://meshvox.net/",
+   "t": "Meshvox",
+   "i": "icons/275117c32c5d.png"
+  },
+  {
+   "h": "https://kite.kagi.com/",
+   "t": "Kite",
+   "i": "icons/b6c91ed74a67.png"
+  },
+  {
+   "h": "https://github.com/abbodi1406/ConsumerESU/",
+   "t": "ConsumerESU",
+   "i": "icons/99cd2175108d.png"
+  },
+  {
+   "h": "https://github.com/ChrisTitusTech/bypassnro/",
+   "t": "bypassnro",
+   "i": "icons/99cd2175108d.png"
+  },
+  {
+   "h": "https://msdl.gravesoft.dev/",
+   "t": "Ms. Soft.w Listing",
+   "i": "icons/0120ed045806.png"
+  },
+  {
+   "h": "https://codepen.io/abbodi1406/full/abXpNRE",
+   "t": "kvm_vl",
+   "i": "icons/66135f0a14e2.png"
+  },
+  {
+   "h": "https://gravesoft.dev/office_c2r_links",
+   "t": "OfficeC2R",
+   "i": "icons/c25d7bbecb96.png"
+  },
+  {
+   "h": "https://forums.mydigitallife.net/threads/office-r-tool-project.84450/",
+   "t": "OfficeRTool",
+   "i": "icons/d9bef19c0918.png"
+  },
+  {
+   "h": "https://msmgtoolkit.in/",
+   "t": "MSMG Toolkit",
+   "i": "icons/c0659eaf6609.png"
+  },
+  {
+   "h": "https://www.ntlite.com/",
+   "t": "NTLite",
+   "i": "icons/1ee9b6d9866e.png"
+  },
+  {
+   "h": "https://uupdump.net/",
+   "t": "UUP Dump",
+   "i": "icons/bc588293fd92.png"
+  },
+  {
+   "h": "https://www.heidoc.net/joomla/technology-science/microsoft/67-microsoft-windows-iso-download-tool",
+   "t": "ISO Download",
+   "i": "icons/6d2211d145a3.png"
+  },
+  {
+   "h": "https://www.microsoft.com/en-in/software-download/windows10",
+   "t": "Windows 10",
+   "i": "icons/c43958940021.png"
+  },
+  {
+   "h": "https://www.microsoft.com/en-us/software-download/windows11",
+   "t": "Windows 11",
+   "i": "icons/c43958940021.png"
+  },
+  {
+   "h": "https://www.windowsafg.com/",
+   "t": "WindowsAFG",
+   "i": "icons/94a404964dc7.png"
+  },
+  {
+   "h": "https://schneegans.de/windows/unattend-generator/",
+   "t": "Unattend Generator",
+   "i": "icons/75c6349e4e3b.png"
+  },
+  {
+   "h": "https://www.scamvoid.net/",
+   "t": "Scamvoid",
+   "i": "icons/5de1e455390a.png"
+  },
+  {
+   "h": "https://www.scamadviser.com/",
+   "t": "ScamAdviser",
+   "i": "icons/833096f7c248.png"
+  },
+  {
+   "h": "https://yopass.se/",
+   "t": "YoPass",
+   "i": "icons/849592b952ef.png"
+  },
+  {
+   "h": "https://pwpush.com/",
+   "t": "PWPush",
+   "i": "icons/807946ef1a9b.png"
+  },
+  {
+   "h": "https://controld.com/free-dns",
+   "t": "ControlD",
+   "i": "icons/67786be0b858.png"
+  },
+  {
+   "h": "https://www.opendns.com/",
+   "t": "Opendns",
+   "i": "icons/5d7a66c60675.png"
+  },
+  {
+   "h": "https://quad9.net/",
+   "t": "Quad9",
+   "i": "icons/1ba783a3c370.png"
+  },
+  {
+   "h": "https://developers.cloudflare.com/cloudflare-one/connections/connect-devices/agentless/dns/dns-over-https/",
+   "t": "Cloudflare",
+   "i": "icons/64dbdb699df3.png"
+  },
+  {
+   "h": "https://takeout.google.com/",
+   "t": "Takeout",
+   "i": "icons/e7cb614703cb.png"
+  },
+  {
+   "h": "https://imgcandy.com/",
+   "t": "IMG Candy",
+   "i": "icons/1f899ac1f273.png"
+  },
+  {
+   "h": "https://mozilla.github.io/translate/",
+   "t": "Translate",
+   "i": "icons/116d8c2346ed.png"
+  },
+  {
+   "h": "https://www.deepl.com/translator",
+   "t": "DeepL",
+   "i": "icons/a37c98028e5a.png"
+  },
+  {
+   "h": "https://www.hirensbootcd.org/",
+   "t": "Hirens Boot",
+   "i": "icons/0fb7f6d0e03f.png"
+  },
+  {
+   "h": "https://medicatusb.com/",
+   "t": "MedicatUSB",
+   "i": "icons/2fff694f755f.png"
+  },
+  {
+   "h": "https://os.click/en",
+   "t": "OS Click",
+   "i": "icons/b97fbcf7ede3.png"
+  },
+  {
+   "h": "https://ameliorated.io/",
+   "t": "Ameliorated",
+   "i": "icons/f409bac36805.png"
+  },
+  {
+   "h": "https://dumpor.io/",
+   "t": "Dumpor",
+   "i": "icons/cdb7fc159d27.png"
+  },
+  {
+   "h": "https://storiesig.info/en/",
+   "t": "StoriesIG",
+   "i": "icons/d183f52bd74e.png"
+  },
+  {
+   "h": "https://inflact.com/instagram-viewer/",
+   "t": "Inflact",
+   "i": "icons/0f4f2da86e30.png"
+  },
+  {
+   "h": "https://twstalker.com/",
+   "t": "twstalker",
+   "i": "icons/26611d74c2d3.png"
+  },
+  {
+   "h": "https://melody.ml/",
+   "t": "Melody",
+   "i": "icons/7d1e4ef66c89.png"
+  },
+  {
+   "h": "https://vocalremover.org/",
+   "t": "Vocal Remover",
+   "i": "icons/6a7b787eebb1.png"
+  },
+  {
+   "h": "https://en.loader.to/4/",
+   "t": "Loader",
+   "i": "icons/f4ceec364035.png"
+  },
+  {
+   "h": "https://pinterestvideodownloader.com/",
+   "t": "Pinterest Downloader",
+   "i": "icons/7bd3914877fb.png"
+  },
+  {
+   "h": "https://fdownloader.net/en",
+   "t": "FB Video Downloader",
+   "i": "icons/4f13144744f1.png"
+  },
+  {
+   "h": "https://spotidown.co/en",
+   "t": "Spotify Downloader",
+   "i": "icons/70fee4b4b905.png"
+  },
+  {
+   "h": "https://spotidownloader.com/en",
+   "t": "Spotidownloader",
+   "i": "icons/ad847b11f5c2.png"
+  },
+  {
+   "h": "https://spowload.com/en",
+   "t": "Spowload",
+   "i": "icons/85f7bc8ff735.png"
+  },
+  {
+   "h": "https://www.reddit.com/answers/",
+   "t": "Reddit",
+   "i": "icons/e3c04a783dae.png"
+  },
+  {
+   "h": "https://reddit-recap.vercel.app/",
+   "t": "Reddit recap",
+   "i": "icons/e42572c0523d.png"
+  },
+  {
+   "h": "https://viddit.red/",
+   "t": "Viddit",
+   "i": "icons/75a9f3a78e08.png"
+  },
+  {
+   "h": "https://rapidsave.com/",
+   "t": "Rapidsave",
+   "i": "icons/779320603b8c.png"
+  },
+  {
+   "h": "https://cryptpad.fr/",
+   "t": "Cryptpad",
+   "i": "icons/837f1da8f641.png"
+  },
+  {
+   "h": "https://www.phot.ai/tools",
+   "t": "Phot",
+   "i": "icons/84d998eb92fd.png"
+  },
+  {
+   "h": "https://www.freeconvert.com/",
+   "t": "Freeconvert",
+   "i": "icons/f5a8671fe972.png"
+  },
+  {
+   "h": "https://www.meter.net/",
+   "t": "Meter",
+   "i": "icons/afe5e5daf2a1.png"
+  },
+  {
+   "h": "https://foxtorrent.ch/",
+   "t": "Foxtorrent",
+   "i": "icons/e4b16e5f23dc.png"
+  },
+  {
+   "h": "https://bitsearch.eu/",
+   "t": "Bitsearch",
+   "i": "icons/7e68ba65eb61.png"
+  },
+  {
+   "h": "https://solidtorrents.eu/",
+   "t": "Solidtorrents",
+   "i": "icons/e81aff5b505d.png"
+  },
+  {
+   "h": "https://comparify.pro/",
+   "t": "Comparify",
+   "i": "icons/77e28921c815.png"
+  },
+  {
+   "h": "https://www.removemd.com/",
+   "t": "Removemd",
+   "i": "icons/385c13894dc3.png"
+  },
+  {
+   "h": "https://coveryourtracks.eff.org/",
+   "t": "Coveryourtracks",
+   "i": "icons/0ad54797c8c6.png"
+  },
+  {
+   "h": "https://softarchive.is/windows/",
+   "t": "SoftArchive",
+   "i": "icons/0f368251ba08.png"
+  },
+  {
+   "h": "https://virgil.samidy.com/",
+   "t": "Virgil",
+   "i": "icons/de4b5bc32690.png"
+  },
+  {
+   "h": "https://www.tldraw.com/",
+   "t": "tldraw",
+   "i": "icons/422d4ca9370f.png"
+  },
+  {
+   "h": "https://excalidraw.com/",
+   "t": "Excalidraw",
+   "i": "icons/bfdf069d3902.png"
+  },
+  {
+   "h": "https://app.diagrams.net/",
+   "t": "diagrams.net",
+   "i": "icons/a9ccacf98696.png"
+  },
+  {
+   "h": "https://useblankly.com/",
+   "t": "Blankly",
+   "i": "icons/0377dea6b6df.png"
+  },
+  {
+   "h": "https://chatgpt.com/",
+   "t": "ChatGPT",
+   "i": "icons/210dccbf3cf6.png"
+  },
+  {
+   "h": "https://gemini.google.com/app",
+   "t": "Gemini",
+   "i": "icons/7509d4277b71.png"
+  },
+  {
+   "h": "https://copilot.microsoft.com/",
+   "t": "Copilot",
+   "i": "icons/5352a241dc0e.png"
+  },
+  {
+   "h": "https://grok.com/",
+   "t": "Grok",
+   "i": "icons/249424e30288.png"
+  },
+  {
+   "h": "https://lumo.proton.me/",
+   "t": "Lumo",
+   "i": "icons/938db29b5146.png"
+  },
+  {
+   "h": "https://documator.cc/",
+   "t": "Documator",
+   "i": "icons/2d7ea3953549.png"
+  },
+  {
+   "h": "https://whybot-khaki.vercel.app/",
+   "t": "Whybot khaki",
+   "i": "icons/8977c2a7cf61.png"
+  },
+  {
+   "h": "https://networkingtoolbox.net/",
+   "t": "NetworkToolBox",
+   "i": "icons/bf5bca813f1f.png"
+  },
+  {
+   "h": "https://elevenlabs.io/",
+   "t": "ElevenLabs",
+   "i": "icons/7317817d3644.png"
+  },
+  {
+   "h": "https://www.wellsaid.io/",
+   "t": "WellSaid",
+   "i": "icons/71aaca93fb81.png"
+  },
+  {
+   "h": "https://riverside.fm/tools",
+   "t": "Riverside Tools",
+   "i": "icons/b9ea1ad9bb69.png"
+  },
+  {
+   "h": "https://clipdrop.co/tools",
+   "t": "ClipDrop Tools",
+   "i": "icons/203465396823.png"
+  },
+  {
+   "h": "https://www.futuretools.io/",
+   "t": "FutureTools",
+   "i": "icons/a62054cfd697.png"
+  },
+  {
+   "h": "https://www.futurepedia.io/",
+   "t": "Futurepedia",
+   "i": "icons/cc15ee88fc8a.png"
+  },
+  {
+   "h": "https://toolspedia.io/",
+   "t": "Toolspedia",
+   "i": "icons/05341a507583.png"
+  },
+  {
+   "h": "https://huggingface.co/spaces",
+   "t": "Hugging Face Spaces",
+   "i": "icons/c399204f0a4e.png"
+  },
+  {
+   "h": "https://www.heygen.com/",
+   "t": "HeyGen",
+   "i": "icons/9e5c32927b82.png"
+  },
+  {
+   "h": "https://invideo.io/",
+   "t": "InVideo",
+   "i": "icons/b6d564730043.png"
+  },
+  {
+   "h": "https://www.unscript.ai/",
+   "t": "Unscript",
+   "i": "icons/f07af913519c.png"
+  },
+  {
+   "h": "https://klingai.com/global/",
+   "t": "Kling AI",
+   "i": "icons/978dee0a23ec.png"
+  },
+  {
+   "h": "https://app.klingai.com/global/",
+   "t": "Kling AI App",
+   "i": "icons/6c5f79b964b4.png"
+  },
+  {
+   "h": "https://notebooklm.google/",
+   "t": "NotebookLM",
+   "i": "icons/91c6da29951f.png"
+  },
+  {
+   "h": "https://reddit-recap.vercel.app/",
+   "t": "Reddit Recap",
+   "i": "icons/e42572c0523d.png"
+  },
+  {
+   "h": "https://stitch.withgoogle.com/",
+   "t": "Google Stitch",
+   "i": "icons/4b77bef06634.png"
+  },
+  {
+   "h": "https://www.krea.ai/",
+   "t": "Krea",
+   "i": "icons/0a6dc65b23e8.png"
+  },
+  {
+   "h": "https://dub.co/",
+   "t": "Dub",
+   "i": "icons/7d588e3b21d3.png"
+  },
+  {
+   "h": "https://manus.im/",
+   "t": "Manus",
+   "i": "icons/a16c532d0210.png"
+  },
+  {
+   "h": "https://www.perplexity.ai/",
+   "t": "Perplexity",
+   "i": "icons/3ea5defa13ee.png"
+  },
+  {
+   "h": "https://www.tryshiro.com/",
+   "t": "Tryshiro",
+   "i": "icons/e652d31b9997.png"
+  },
+  {
+   "h": "https://chat.minimax.io/",
+   "t": "MiniMax",
+   "i": "icons/0ff70dbe7a70.png"
+  },
+  {
+   "h": "https://sora.chatgpt.com/",
+   "t": "Sora",
+   "i": "icons/f69b72efdab8.png"
+  },
+  {
+   "h": "https://www.doesmyideaexist.com/",
+   "t": "Doesmyideaexist",
+   "i": "icons/acb9ec632101.png"
+  },
+  {
+   "h": "https://github.com/ios12checker/Windows-Maintenance-Tool/",
+   "t": "Windows Maintenance Tool",
+   "i": "icons/99cd2175108d.png"
+  },
+  {
+   "h": "https://github.com/ios12checker/MSS-Mac-Service-Script",
+   "t": "Mac Service Script",
+   "i": "icons/99cd2175108d.png"
+  },
+  {
+   "h": "https://github.com/ChrisTitusTech/linutil",
+   "t": "Linux Utility",
+   "i": "icons/99cd2175108d.png"
+  },
+  {
+   "h": "https://github.com/memstechtips/UnattendedWinstall",
+   "t": "UnattendedWinstall",
+   "i": "icons/99cd2175108d.png"
+  },
+  {
+   "h": "https://getcurato.online/",
+   "t": "Getcurato",
+   "i": "icons/787d183c6416.png"
+  },
+  {
+   "h": "https://docstransfer.com/",
+   "t": "Docstransfer",
+   "i": "icons/21583a9d4ceb.png"
+  },
+  {
+   "h": "https://certs.msfthub.wiki/",
+   "t": "Certs",
+   "i": "icons/c573177605a4.png"
+  },
+  {
+   "h": "https://www.classcentral.com/",
+   "t": "Classcentral",
+   "i": "icons/79b19293b79b.png"
+  },
+  {
+   "h": "https://archive.ph/",
+   "t": "Archive",
+   "i": "icons/3d8312eb9143.png"
+  },
+  {
+   "h": "https://check.labs.greynoise.io/",
+   "t": "Check",
+   "i": "icons/c99aa6d7b8ab.png"
+  },
+  {
+   "h": "https://photoshop.adobe.com/",
+   "t": "Photoshop",
+   "i": "icons/acf44ea5e907.png"
+  },
+  {
+   "h": "https://filedropshare.com/",
+   "t": "Filedropshare",
+   "i": "icons/7500e1557b1f.png"
+  },
+  {
+   "h": "https://rsstodolist.eu/",
+   "t": "Rsstodolist",
+   "i": "icons/3d33c1ca7921.png"
+  },
+  {
+   "h": "https://www.perplexity.ai/discover",
+   "t": "Perplexity",
+   "i": "icons/3ea5defa13ee.png"
+  },
+  {
+   "h": "https://distro.tv/",
+   "t": "Distro",
+   "i": "icons/fcd6f5877d98.png"
+  },
+  {
+   "h": "https://numla.app/",
+   "t": "Numla",
+   "i": "icons/a13f0ab1e150.png"
+  },
+  {
+   "h": "https://kaic.me/win-post-install/",
+   "t": "Kaic",
+   "i": "icons/6937feaefa86.png"
+  },
+  {
+   "h": "https://ai.stellarinfo.com/",
+   "t": "Ai",
+   "i": "icons/f5e01b3f2b6f.png"
+  },
+  {
+   "h": "https://openpsychometrics.org/",
+   "t": "Openpsychometrics",
+   "i": "icons/a5c5d4a198ae.png"
+  },
+  {
+   "h": "https://www.16personalities.com/",
+   "t": "16personalities",
+   "i": "icons/4594cb7d1977.png"
+  },
+  {
+   "h": "https://isitreallyfoss.com/",
+   "t": "Isitreallyfoss",
+   "i": "icons/1f61e4cfdca7.png"
+  },
+  {
+   "h": "https://securenotes.net/",
+   "t": "Securenotes",
+   "i": "icons/0875f524506e.png"
+  },
+  {
+   "h": "https://tuxmate.com/",
+   "t": "Tuxmate",
+   "i": "icons/fa151203b5ee.png"
+  },
+  {
+   "h": "https://pdfedit.best/",
+   "t": "Pdfedit",
+   "i": "icons/c3d9e7b0af63.png"
+  },
+  {
+   "h": "https://linkcleaner.app/",
+   "t": "Linkcleaner",
+   "i": "icons/9ed9c6bc7110.png"
+  },
+  {
+   "h": "https://changes.fmhy.bid/",
+   "t": "Changes",
+   "i": "icons/2f8b8588ba9a.png"
+  },
+  {
+   "h": "https://fmhy-tracker.pages.dev/",
+   "t": "Fmhy tracker",
+   "i": "icons/dd2bd7c49165.png"
+  },
+  {
+   "h": "https://everythingmoe.com/",
+   "t": "Everythingmoe",
+   "i": "icons/d97d8f789bc3.png"
+  },
+  {
+   "h": "https://chithi.dev/",
+   "t": "Chithi",
+   "i": "icons/22c215ea2270.png"
+  },
+  {
+   "h": "https://web.localsend.org/",
+   "t": "Web",
+   "i": "icons/6d3d8a1eeb1a.png"
+  },
+  {
+   "h": "https://saavn-web-ui.vercel.app/",
+   "t": "Saavn web ui",
+   "i": "icons/05f4ab85ef2e.png"
+  },
+  {
+   "h": "https://www.pdfgear.com/online-tools/",
+   "t": "Pdfgear",
+   "i": "icons/6e4c59916172.png"
+  },
+  {
+   "h": "https://www.expandurl.net/",
+   "t": "Expandurl",
+   "i": "icons/9b7af018c064.png"
+  },
+  {
+   "h": "https://markkit.dev/",
+   "t": "Markkit",
+   "i": "icons/66e3baa46635.png"
+  },
+  {
+   "h": "https://markdowntoword.io/",
+   "t": "Markdowntoword",
+   "i": "icons/9369e08c9c8e.png"
+  },
+  {
+   "h": "https://8gwifi.org/tutorials/",
+   "t": "8gwifi",
+   "i": "icons/af206a301867.png"
+  },
+  {
+   "h": "https://twiiit.com/",
+   "t": "Twiiit",
+   "i": "icons/c91cef953c90.png"
+  },
+  {
+   "h": "https://github.com/zedeus/nitter/wiki/Instances",
+   "t": "Github",
+   "i": "icons/99cd2175108d.png"
+  },
+  {
+   "h": "https://dos.zone/",
+   "t": "Dos",
+   "i": "icons/6bc362378784.png"
+  },
+  {
+   "h": "https://www.rootz.so/",
+   "t": "Rootz",
+   "i": "icons/028fc3776340.png"
+  }
+ ]
+}

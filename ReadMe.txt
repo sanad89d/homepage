@@ -1,29 +1,11 @@
-To Add Link Edit The Code Below
+This project got an upgrade — READ ME.md instead!
 
-<tr width="25%" style='width:25%;background:#EAFFFF;padding:.75pt .75pt .75pt .75pt'>
-	<td> <a href="#"> # </a> </td>	
-	<td> <a href="#"> # </a> </td>	
-	<td> <a href="#"> # </a> </td>
-	<td> <a href="#"> # </a> </td>
-	</tr>
+How to update bookmarks now (no HTML editing anymore):
+  1. Export bookmarks from your browser
+  2. Put the export file into the Bk\ folder (replace the old one)
+  3. Run  update.bat  (Windows)  or  update.sh  (Linux/Mac)
 
-<tr width="25%" style='width:25%;background:#EAFFFF;padding:.75pt .75pt .75pt .75pt'>
-	<td> <a href="#"> # </a> </td>
-	<td> <a href="#"> # </a> </td>
-	<td> <a href="#"> # </a> </td>	
-	<td> <a href="#"> # </a> </td>
-</tr>
+To edit the HOME page (index.html) links, edit script.js:
+    { href: "https://example.com/", text: "Example" },
 
-<tr width="25%" style='width:25%;background:#EAFFFF;padding:.75pt .75pt .75pt .75pt'>
-	<td> <a href="#"> # </a> </td>
-	<td> <a href="#"> # </a> </td>
-	<td> <a href="#"> # </a> </td>
-	<td> <a href="#"> # </a> </td>
-</tr>
-
-<tr width="25%" style='width:25%;background:#EAFFFF;padding:.75pt .75pt .75pt .75pt'>
-	<td> <a href="#"> # </a> </td>
-	<td> <a href="#"> # </a> </td>
-	<td> <a href="#"> # </a> </td>
-	<td> <a href="#"> # </a> </td>
-</tr>
+Full instructions: README.md

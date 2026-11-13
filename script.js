@@ -1,5 +1,14 @@
+/* ============================================================================
+   script.js — HOME PAGE LINKS (data only; edit here, then run update.bat/update.sh
+   only if you want favicons downloaded for the new links — searching works
+   immediately without any update).
+   ----------------------------------------------------------------------------
+   Add / change a line inside the list below:
+       { href: "https://example.com/", text: "Example" },
+   The parser (bookmark_parser.py) also reads this list to fetch favicons.
+   ============================================================================ */
 
-const linksRows = [
+window.HOME_LINKS = [
   { href: "https://accounts.google.com/signin/v2/identifier?service=mail", text: "Gmail" },
   { href: "https://outlook.live.com/owa/", text: "Outlook" },
   { href: "https://mail.yahoo.com/", text: "Yahoo" },
@@ -19,7 +28,7 @@ const linksRows = [
   { href: "https://odysee.com/", text: "Odysee" },
   { href: "https://api.invidious.io/", text: "Invidious" },
   { href: "https://youtube4kdownloader.com/en66/", text: "YoutubeDownloader" },
-  
+
   { href: "https://searx.space/", text: "Searx" },
   { href: "https://search.brave.com/", text: "Brave" },
   { href: "https://duckduckgo.com/", text: "DuckDuckGo" },
@@ -58,7 +67,17 @@ const linksRows = [
   { href: "https://send-anywhere.com/", text: "Send Anywhere" },
   { href: "https://github.com/timvisee/send-instances/tree/master?tab=readme-ov-file#instances", text: "Send" },
   { href: "https://wetransfer.com/", text: "WeTransfer" },
+  { href: "https://zappfiles.com/", text: "ZappFiles" },
+
   { href: "https://pairdrop.net/", text: "PairDrop" },
+  { href: "https://web.localsend.org/", text: "LocalSend" },
+  { href: "https://podcasts.apple.com/us/search", text: "Podcast" },
+  { href: "https://www.iheart.com/podcast/", text: "iHeart" },
+
+  { href: "https://app.dashbeam.net/", text: "DashBeam" },
+  { href: "https://getcroc.com/", text: "Cros" },
+  { href: "https://filedropshare.com/", text: "FileDropShare" },
+  { href: "https://filesync.app/", text: "FileSync" },
 
   { href: "https://transfer.it/start", text: "Transfer" },
   { href: "https://privacysafe.locker/", text: "Privacysafe" },
@@ -80,7 +99,7 @@ const linksRows = [
   { href: "https://www.printfriendly.com/", text: "Printfriendly" },
   { href: "https://www.chatpdf.com/", text: "Chatpdf" },
 
-  { href: "https://www.listennotes.com/", text: "Podcast" },
+  { href: "https://app.element.io/", text: "Element" },  
   { href: "https://web.whatsapp.com/", text: "WhatsApp Web" },
   { href: "https://messages.google.com/web/welcome", text: "Messages" },
   { href: "https://meet.jit.si/", text: "Jitsi" },
@@ -108,7 +127,7 @@ const linksRows = [
   { href: "https://unblock-it.com/", text: "Unblockit" },
   { href: "https://siteunblocked.info/", text: "Site Unblocked" },
   { href: "https://www.pdfdrive.com/", text: "PDF Drive" },
-  { href: "https://www.sci-hub.pub/", text: "SciHub" },
+  { href: "https://sci-hub.ren/", text: "SciHub" },
 
   { href: "https://portableapps.com/apps", text: "PortableApps" },
   { href: "https://portapps.io/apps/", text: "PortApps" },
@@ -144,7 +163,7 @@ const linksRows = [
   { href: "https://dnschecker.org/all-tools.php", text: "Dnschecker" },
   { href: "https://www.urlvoid.com/", text: "Urlvoid" },
   { href: "https://browserleaks.com/", text: "BrowserLeaks" },
-  
+
   { href: "https://web-check.xyz/", text: "WebCheck" },
   { href: "https://www.scamadviser.com/", text: "Scamadviser" },
   { href: "https://www.scamvoid.net/", text: "Scamvoid" },
@@ -190,18 +209,18 @@ const linksRows = [
   { href: "https://apkaward.com/", text: "Apkaward" },
   { href: "https://an1.com/tags/mods/", text: "An1" },
 
-  { href: "https://psa.rip/", text: "PSA" },
+  { href: "https://psarips.is/", text: "PSA" },
   { href: "https://pahe.ink/", text: "Pahe" },
   { href: "https://www.yourserie.com/", text: "Yourserie" },
   { href: "https://rlsbb.ru/", text: "ResleaseBB" },
 
-  { href: "https://e13.extraflix.mobi/", text: "Extraflix" },
+  { href: "https://e14.extraflix.mobi/", text: "Extraflix" },
   { href: "https://d4.downloadhub.tw/", text: "DownloadHub" },
-  { href: "https://1desiremovies.lat/", text: "DesireMovies" },
+  { href: "https://1desiremovies.beauty/", text: "DesireMovies" },
   { href: "https://cinevood.net/", text: "Cinevood" },
 
-  { href: "https://new1.ssrmovies.page/", text: "SSRMovies" },
-  { href: "https://new12.hdhub4u.cl/", text: "HDHub4u" },
+  { href: "https://site2.ssrmovies.page/", text: "SSRMovies" },
+  { href: "https://new13.hdhub4u.cl/", text: "HDHub4u" },
   { href: "https://www.1tamilmv.io/", text: "TamilMV" },
   { href: "https://yts.bz/", text: "YTS" },
 
@@ -249,7 +268,7 @@ const linksRows = [
   { href: "https://rufus.ie/en/", text: "Rufus" },
   { href: "https://www.ventoy.net/en/index.html", text: "Ventoy" },
   { href: "https://iventoy.com/en/index.html", text: "iVentoy" },
-  
+
   { href: "https://meshvox.net/", text: "Meshvox" },
   { href: "https://kite.kagi.com/", text: "Kite" },
   { href: "https://github.com/abbodi1406/ConsumerESU/", text: "ConsumerESU" },
@@ -319,7 +338,7 @@ const linksRows = [
   { href: "https://bitsearch.eu/", text: "Bitsearch" },
   { href: "https://solidtorrents.eu/", text: "Solidtorrents" },
   { href: "https://comparify.pro/", text: "Comparify" },
-  
+
   { href: "https://www.removemd.com/", text: "Removemd" },
   { href: "https://coveryourtracks.eff.org/", text: "Coveryourtracks" },
   { href: "https://softarchive.is/windows/", text: "SoftArchive" },
@@ -334,7 +353,7 @@ const linksRows = [
   { href: "https://gemini.google.com/app", text: "Gemini" },
   { href: "https://copilot.microsoft.com/", text: "Copilot" },
   { href: "https://grok.com/", text: "Grok" },
-  
+
   { href: "https://lumo.proton.me/", text: "Lumo" },
   { href: "https://documator.cc/", text: "Documator" },
   { href: "https://whybot-khaki.vercel.app/", text: "Whybot khaki" },
@@ -344,17 +363,17 @@ const linksRows = [
   { href: "https://www.wellsaid.io/", text: "WellSaid" },
   { href: "https://riverside.fm/tools", text: "Riverside Tools" },
   { href: "https://clipdrop.co/tools", text: "ClipDrop Tools" },
-  
+
   { href: "https://www.futuretools.io/", text: "FutureTools" },
   { href: "https://www.futurepedia.io/", text: "Futurepedia" },
   { href: "https://toolspedia.io/", text: "Toolspedia" },
   { href: "https://huggingface.co/spaces", text: "Hugging Face Spaces" },
-  
+
   { href: "https://www.heygen.com/", text: "HeyGen" },
   { href: "https://invideo.io/", text: "InVideo" },
   { href: "https://www.unscript.ai/", text: "Unscript" },
   { href: "https://klingai.com/global/", text: "Kling AI" },
-  
+
   { href: "https://app.klingai.com/global/", text: "Kling AI App" },
   { href: "https://notebooklm.google/", text: "NotebookLM" },
   { href: "https://reddit-recap.vercel.app/", text: "Reddit Recap" },
@@ -420,119 +439,3 @@ const linksRows = [
   { href: "https://dos.zone/", text: "Dos" },
   { href: "https://www.rootz.so/", text: "Rootz" }
 ];
-
-// Light/Dark Mode Toggle
-document.addEventListener('DOMContentLoaded', () => {
-  const toggle = document.getElementById('theme-toggle');
-
-  if (localStorage.getItem('theme') === 'dark') {
-    document.body.classList.add('dark-mode');
-    if (toggle) toggle.checked = true;
-  }
-
-  if (toggle) {
-    toggle.addEventListener('change', () => {
-      document.body.classList.toggle('dark-mode');
-      localStorage.setItem(
-        'theme',
-        document.body.classList.contains('dark-mode') ? 'dark' : 'light'
-      );
-    });
-  }
-
-  // -------------------------------
-  // Searchable Table Function
-  // -------------------------------
-  function createSearchableTable(containerId, data, filter = '') {
-    const container = document.getElementById(containerId);
-    if (!container) return;
-
-    const search = filter.toLowerCase();
-    const filtered = data.filter(link =>
-      link.text.toLowerCase().includes(search) || link.href.toLowerCase().includes(search)
-    );
-
-    container.innerHTML = '';
-    const table = document.createElement('table');
-
-    for (let i = 0; i < filtered.length; i += 4) {
-      const tr = document.createElement('tr');
-      for (let j = i; j < i + 4 && j < filtered.length; j++) {
-        const td = document.createElement('td');
-        const a = document.createElement('a');
-        a.href = filtered[j].href;
-        a.textContent = filtered[j].text;
-        a.target = '_blank';
-        a.rel = 'noopener noreferrer';
-        td.appendChild(a);
-        tr.appendChild(td);
-      }
-      table.appendChild(tr);
-    }
-
-    container.appendChild(table);
-
-    // ✅ Add favicons after table creation
-    addFavicons(container);
-  }
-
-  // -------------------------------
-  // Favicon Adder Function
-  // -------------------------------
-  function addFavicons(root = document) {
-    const links = root.querySelectorAll('a[href]');
-    links.forEach(a => {
-      // ❌ Skip button-style links or those inside <button>
-      if (a.classList.contains('button') || a.closest('button')) return;
-
-      // Prevent duplicate favicons
-      if (a.querySelector('img.favicon')) return;
-
-      try {
-        const url = new URL(a.href);
-        const domain = url.hostname;
-        const faviconUrl = `https://www.google.com/s2/favicons?sz=32&domain=${domain}`;
-
-        // Create favicon image
-        const img = document.createElement('img');
-        img.src = faviconUrl;
-        img.width = 16;
-        img.height = 16;
-        img.alt = '';
-        img.loading = 'lazy';
-        img.className = 'favicon';
-        img.style.marginRight = '6px';
-        img.style.borderRadius = '4px';
-        img.style.verticalAlign = 'middle';
-
-        // Wrap link text in a <span> so underline applies only to text
-        const textSpan = document.createElement('span');
-        textSpan.textContent = a.textContent.trim();
-
-        // Replace original text with icon + span
-        a.textContent = '';
-        a.append(img, textSpan);
-      } catch (e) {
-        console.warn('Skipping invalid link:', a.href);
-      }
-    });
-  }
-
-  // -------------------------------
-  // Init search
-  // -------------------------------
-  const containerId = 'searchable-table-container';
-  const input = document.getElementById('search-input');
-
-  if (containerId && input) {
-    createSearchableTable(containerId, linksRows);
-
-    input.addEventListener('input', (e) => {
-      createSearchableTable(containerId, linksRows, e.target.value);
-    });
-  } else {
-    // Also add favicons to any static links on load
-    addFavicons();
-  }
-});
-    
