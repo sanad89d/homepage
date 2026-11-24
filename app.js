@@ -341,6 +341,13 @@
         resultsEl.innerHTML = "";
         resultsEl.appendChild(resultsHeader(0, ""));
       }
+
+      // The search bar is sticky, so it can be used from anywhere on a long
+      // page. Bring the top of the fresh result list into view right under
+      // it — otherwise typing from deep in the tree leaves the results far
+      // above the fold. "instant" beats the CSS scroll-behavior: smooth here
+      // (smooth scrolling on every keystroke feels laggy and fights debounce).
+      resultsEl.scrollIntoView({ block: "start", behavior: "instant" });
     }, 160);
     return { run, reset: resetSearch };
   }

@@ -67,17 +67,7 @@ window.HOME_LINKS = [
   { href: "https://send-anywhere.com/", text: "Send Anywhere" },
   { href: "https://github.com/timvisee/send-instances/tree/master?tab=readme-ov-file#instances", text: "Send" },
   { href: "https://wetransfer.com/", text: "WeTransfer" },
-  { href: "https://zappfiles.com/", text: "ZappFiles" },
-
   { href: "https://pairdrop.net/", text: "PairDrop" },
-  { href: "https://web.localsend.org/", text: "LocalSend" },
-  { href: "https://podcasts.apple.com/us/search", text: "Podcast" },
-  { href: "https://www.iheart.com/podcast/", text: "iHeart" },
-
-  { href: "https://app.dashbeam.net/", text: "DashBeam" },
-  { href: "https://getcroc.com/", text: "Cros" },
-  { href: "https://filedropshare.com/", text: "FileDropShare" },
-  { href: "https://filesync.app/", text: "FileSync" },
 
   { href: "https://transfer.it/start", text: "Transfer" },
   { href: "https://privacysafe.locker/", text: "Privacysafe" },
@@ -99,7 +89,7 @@ window.HOME_LINKS = [
   { href: "https://www.printfriendly.com/", text: "Printfriendly" },
   { href: "https://www.chatpdf.com/", text: "Chatpdf" },
 
-  { href: "https://app.element.io/", text: "Element" },  
+  { href: "https://www.listennotes.com/", text: "Podcast" },
   { href: "https://web.whatsapp.com/", text: "WhatsApp Web" },
   { href: "https://messages.google.com/web/welcome", text: "Messages" },
   { href: "https://meet.jit.si/", text: "Jitsi" },
@@ -214,9 +204,9 @@ window.HOME_LINKS = [
   { href: "https://www.yourserie.com/", text: "Yourserie" },
   { href: "https://rlsbb.ru/", text: "ResleaseBB" },
 
-  { href: "https://e14.extraflix.mobi/", text: "Extraflix" },
+  { href: "https://e13.extraflix.mobi/", text: "Extraflix" },
   { href: "https://d4.downloadhub.tw/", text: "DownloadHub" },
-  { href: "https://1desiremovies.beauty/", text: "DesireMovies" },
+  { href: "https://1desiremovies.homes/", text: "DesireMovies" },
   { href: "https://cinevood.net/", text: "Cinevood" },
 
   { href: "https://site2.ssrmovies.page/", text: "SSRMovies" },

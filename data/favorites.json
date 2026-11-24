@@ -1,9 +1,9 @@
 {
  "id": "favorites",
  "title": "Edge Favorites",
- "updated": "2026-11-12 05:38 UTC",
+ "updated": "2026-11-24 04:13 UTC",
  "source": "favorites.html",
- "links": 2715,
+ "links": 2719,
  "tree": {
   "name": "",
   "path": [],
@@ -11085,6 +11085,21 @@
       "t": "Website Hunt",
       "h": "https://www.websitehunt.co/",
       "i": "icons/227cc49fe55d.png"
+     },
+     {
+      "t": "SyntheticGenerator",
+      "h": "https://wfrcanalytics.github.io/APP-synthetic-data-generator/",
+      "i": "icons/2e880cd59a85.png"
+     },
+     {
+      "t": "SyntheticGenerator · GitHub",
+      "h": "https://github.com/WFRCAnalytics/APP-synthetic-data-generator",
+      "i": "icons/99cd2175108d.png"
+     },
+     {
+      "t": "BulkFolderCreator",
+      "h": "https://bulkfoldercreator.site/",
+      "i": "icons/2dfce6ebf582.png"
      }
     ],
     "children": [
@@ -13130,6 +13145,11 @@
       "t": "AI Fiesta",
       "h": "https://aifiesta.ai/",
       "i": "icons/7a8b5fe5e7e8.png"
+     },
+     {
+      "t": "Locally",
+      "h": "https://locallyai.app/",
+      "i": "icons/92f1da113355.png"
      }
     ],
     "children": [

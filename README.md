@@ -16,6 +16,10 @@ from your browser exports** — you never hand-edit HTML anymore.
 | `bookmark_parser.py` | The engine: parses `Bk/` → everything else |
 | `setup.bat` / `setup.sh` | One-time setup on a new machine |
 | `update.bat` / `update.sh` | Run every time you update bookmarks |
+| `CHANGES.md` | Version history (current version: **1.1.0**) |
+
+The project is tracked in git; the `update.*` scripts never commit, so you stay
+in control of what gets published.
 
 ---
 
@@ -126,6 +130,11 @@ python -m http.server 8080    # then open http://localhost:8080
 - All pages use the **Comic Sans MS** font family and scale with screen size /
   resolution (root `font-size` is clamped to the viewport width).
 - Press **`/`** anywhere to jump to the search box, on every page.
+- **Results always come to you**: after a search renders, the page jumps to the
+  **top of the result list**, just below the sticky search bar — typing while
+  scrolled deep into a folder no longer leaves the answers off-screen. The jump
+  is instant (no smooth-scroll lag per keystroke), respects
+  `prefers-reduced-motion`, and never interferes with folder deep-links.
 - **Fast search**: results are computed from a **prebuilt lowercase index**
   (`buildSearchIndex`, built once per tree) and keystrokes are **debounced**
   (160 ms), so typing stays instant even with 10,000+ links. Result grids are
@@ -166,7 +175,27 @@ python -m http.server 8080    # then open http://localhost:8080
 - Favicons live only in `fav/` — the pages reference `fav/icons/<hash>.png`
   paths written into `data/*.json`.
 
-## 7. Deploying (GitHub Pages)
+## 7. Design / review tooling
+
+These are **agent skills installed on this machine, not site dependencies** —
+the pages remain plain HTML/CSS/JS and still work by double-click, offline:
+
+| Tool | How it was installed | What it is used for |
+|---|---|---|
+| Impeccable | `npx impeccable install` | mechanical slop detector, UX critique / technical audit |
+| UI UX Pro Max | `npm i -g ui-ux-pro-max-cli` + `uipro init --ai opencode --global` | searchable UX rules, palettes, type and design-system guidance |
+| Hallmark | installed agent skill | `sloplint` quality floor + rendered-page checks |
+| Taste Skill | `npx skills add https://github.com/Leonxlnx/taste-skill --skill design-taste-frontend -g -a opencode -y` | anti-slop frontend review and browser checks |
+| REA | installed agent skill + MCP server | reverse-engineering / binary and browser inspection |
+
+Only findings that respect the pinned brief were adopted: a
+`prefers-reduced-motion` fallback, `overflow-x: clip`, a visible focus ring on
+the theme toggle, a meta description in every generated page, and the
+search-results scroll position. Hallmark's generic defaults (swap the font,
+drop the glass, remove the M3 palette/gradient) deliberately do **not** apply
+here — this design is intentional.
+
+## 8. Deploying (GitHub Pages)
 
 The update scripts are **local only** — they never touch git. After running
 one, deploy manually:

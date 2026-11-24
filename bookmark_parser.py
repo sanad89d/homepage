@@ -13,6 +13,7 @@ everything this site needs:
   4. fav/icons/<hash>.png     -> favicon files (extracted from the export's
                                  ICON= attribute, or downloaded as fallback)
   5. <source>.html            -> ready-to-use glass/M3 page shell for each export
+     (runtime search + scroll-to-results lives in app.js, shared by all pages)
 
 Usage:
     python bookmark_parser.py                 # full update
@@ -39,6 +40,7 @@ from pathlib import Path
 # --------------------------------------------------------------------------
 # Configuration
 # --------------------------------------------------------------------------
+VERSION = "1.1.0"
 ROOT = Path(__file__).resolve().parent
 BK_DIR = ROOT / "Bk"
 DATA_DIR = ROOT / "data"
@@ -510,6 +512,7 @@ PAGE_TEMPLATE = """<!DOCTYPE html>
   <meta http-equiv="Content-Security-Policy"
         content="default-src 'self' file:; script-src 'self' file:; style-src 'self' file: 'unsafe-inline'; img-src * data: blob:; connect-src 'self' file:; font-src 'self' file: data:; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'" />
   <meta name="referrer" content="no-referrer" />
+  <meta name="description" content="Personal homepage: cross-page bookmark search, folder threads and local favicons." />
   <title>{title} - HomePage</title>
   <meta name="theme-color" content="#f7f3fa" />
   <link rel="icon" type="image/png" sizes="512x512" href="fav/favicon.png" />
@@ -718,7 +721,7 @@ def main():
             pass
 
     stamp = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
-    print(f"bookmark_parser -> {stamp}")
+    print(f"bookmark_parser v{VERSION} -> {stamp}")
 
     pages = []
     trees = {}

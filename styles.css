@@ -75,6 +75,8 @@ body.dark-mode {
 /* ---------- Base ---------- */
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
+/* a long URL or a wide grid must never create sideways scrolling */
+html, body { overflow-x: clip; }
 
 body {
   margin: 0;
@@ -240,6 +242,11 @@ input:checked + .slider::before {
   transform: translateX(26px);
   background-color: var(--on-primary);
 }
+/* the checkbox itself is visually hidden — the track carries its focus ring */
+.switch input:focus-visible + .slider {
+  outline: 2px solid var(--primary);
+  outline-offset: 3px;
+}
 
 /* ---------- Page layout (everything centred) ---------- */
 main, .page-wrap, #searchable-table-container { margin-left: auto; margin-right: auto; }
@@ -401,6 +408,8 @@ img.favicon {
 }
 
 /* ---------- Search results ---------- */
+/* searching from deep in a page jumps here, clear of the sticky topbar */
+#search-results { scroll-margin-top: calc(4.5rem + 18px); }
 .results { padding: 18px; margin-bottom: 20px; }
 .results.hidden { display: none; }
 .results-head {
@@ -579,3 +588,14 @@ img.favicon {
 ::-webkit-scrollbar { width: 10px; height: 10px; }
 ::-webkit-scrollbar-thumb { background: var(--outline-variant); border-radius: 8px; }
 ::-webkit-scrollbar-track { background: transparent; }
+
+/* ---------- Reduced motion ---------- */
+/* respect the OS accessibility setting; static content stays fully visible */
+@media (prefers-reduced-motion: reduce) {
+  html, body { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
