@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-24 04:13 UTC",
+ "updated": "2026-12-08 07:53 UTC",
  "links": [
   {
    "h": "https://accounts.google.com/signin/v2/identifier?service=mail",
@@ -7,9 +7,9 @@
    "i": "icons/4b73253fa4ba.png"
   },
   {
-   "h": "https://outlook.live.com/owa/",
+   "h": "https://outlook.office.com/mail/",
    "t": "Outlook",
-   "i": "icons/f72f44e3c3f7.png"
+   "i": "icons/f4af0c1f8270.png"
   },
   {
    "h": "https://mail.yahoo.com/",

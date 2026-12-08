@@ -1,36 +1,36 @@
 {
- "updated": "2026-11-24 04:13 UTC",
+ "updated": "2026-12-08 07:53 UTC",
  "pages": [
   {
    "id": "bookmarks",
    "title": "Brave Bookmarks",
    "file": "bookmarks.html",
-   "links": 6982,
-   "updated": "2026-11-24 04:13 UTC",
+   "links": 7018,
+   "updated": "2026-12-08 07:53 UTC",
    "source": "bookmarks.html"
   },
   {
    "id": "DuckDuckGo",
    "title": "DuckDuckGo Favorites",
    "file": "DuckDuckGo.html",
-   "links": 1619,
-   "updated": "2026-11-24 04:13 UTC",
+   "links": 1965,
+   "updated": "2026-12-08 07:53 UTC",
    "source": "DuckDuckGo.html"
   },
   {
    "id": "favorites",
    "title": "Edge Favorites",
    "file": "favorites.html",
-   "links": 2719,
-   "updated": "2026-11-24 04:13 UTC",
+   "links": 2725,
+   "updated": "2026-12-08 07:53 UTC",
    "source": "favorites.html"
   },
   {
    "id": "ungoogled",
    "title": "Ungoogled Bookmarks",
    "file": "ungoogled.html",
-   "links": 417,
-   "updated": "2026-11-24 04:13 UTC",
+   "links": 418,
+   "updated": "2026-12-08 07:53 UTC",
    "source": "ungoogled.html"
   }
  ]

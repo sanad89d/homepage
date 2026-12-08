@@ -1,9 +1,9 @@
 {
  "id": "favorites",
  "title": "Edge Favorites",
- "updated": "2026-11-24 04:13 UTC",
+ "updated": "2026-12-08 07:53 UTC",
  "source": "favorites.html",
- "links": 2719,
+ "links": 2725,
  "tree": {
   "name": "",
   "path": [],
@@ -4925,9 +4925,9 @@
       ],
       "links": [
        {
-        "t": "7-10",
-        "h": "https://7-10.in/",
-        "i": "icons/2a1cbd775cdd.png"
+        "t": "7-10 | seventen.in",
+        "h": "https://seventen.in/",
+        "i": "icons/167ce7618815.png"
        },
        {
         "t": "Abros",
@@ -4965,6 +4965,11 @@
         "i": "icons/2e781ec36f56.png"
        },
        {
+        "t": "BanjaaranStudio",
+        "h": "https://banjaaran.in/",
+        "i": "icons/2ba1463cb684.png"
+       },
+       {
         "t": "BATA",
         "h": "https://www.bata.com/in/",
         "i": "icons/6c32a41dcd98.png"
@@ -4980,9 +4985,24 @@
         "i": "icons/525d7f4529a7.png"
        },
        {
+        "t": "CHNKS",
+        "h": "https://chnks.in/",
+        "i": "icons/ed20d9eaa8b0.png"
+       },
+       {
+        "t": "Chupps",
+        "h": "https://chupps.com/",
+        "i": "icons/d03cc34245fc.png"
+       },
+       {
         "t": "Comet",
         "h": "https://www.wearcomet.com/",
         "i": "icons/37437ab948ca.png"
+       },
+       {
+        "t": "Condor Trendz",
+        "h": "https://www.condortrendz.com/",
+        "i": "icons/3236073a8aed.png"
        },
        {
         "t": "CrepdogCrew",
@@ -4993,6 +5013,11 @@
         "t": "Crocs",
         "h": "https://www.crocs.in/",
         "i": "icons/aea74fd9fb9e.png"
+       },
+       {
+        "t": "Cuero",
+        "h": "https://cuero.in/",
+        "i": "icons/9fef0c8ebf66.png"
        },
        {
         "t": "Culture Circle",
@@ -5018,6 +5043,11 @@
         "t": "Flatheads",
         "h": "https://www.flatheads.in/",
         "i": "icons/5456498ffa24.png"
+       },
+       {
+        "t": "Gully Labs",
+        "h": "https://gullylabs.com/",
+        "i": "icons/09d3a2dcc5b3.png"
        },
        {
         "t": "Heelium",
@@ -5055,6 +5085,11 @@
         "i": "icons/c7d9aaf0a6e1.png"
        },
        {
+        "t": "Ludic",
+        "h": "https://ludic.life/",
+        "i": "icons/38653e01f2c0.png"
+       },
+       {
         "t": "Metro",
         "h": "https://www.metroshoes.com/",
         "i": "icons/d1fddc0da69d.png"
@@ -5078,6 +5113,16 @@
         "t": "Nike",
         "h": "https://www.nike.com/in/",
         "i": "icons/51ef15c0a227.png"
+       },
+       {
+        "t": "one8",
+        "h": "https://one8.com/",
+        "i": "icons/3f612833cf21.png"
+       },
+       {
+        "t": "Ozuri",
+        "h": "https://ozuri.in/",
+        "i": "icons/e8b605d36159.png"
        },
        {
         "t": "Paragon",
@@ -5185,34 +5230,9 @@
         "i": "icons/263858d3a690.png"
        },
        {
-        "t": "Gully Labs",
-        "h": "https://gullylabs.com/",
-        "i": "icons/09d3a2dcc5b3.png"
-       },
-       {
-        "t": "Cuero",
-        "h": "https://cuero.in/",
-        "i": "icons/9fef0c8ebf66.png"
-       },
-       {
-        "t": "Ozuri",
-        "h": "https://ozuri.in/",
-        "i": "icons/e8b605d36159.png"
-       },
-       {
-        "t": "Condor Trendz",
-        "h": "https://www.condortrendz.com/",
-        "i": "icons/3236073a8aed.png"
-       },
-       {
         "t": "ZenBarefoot",
         "h": "https://www.zenbarefoot.com/",
         "i": "icons/9a51a187715c.png"
-       },
-       {
-        "t": "Chupps",
-        "h": "https://chupps.com/",
-        "i": "icons/d03cc34245fc.png"
        }
       ],
       "children": []
@@ -6955,6 +6975,11 @@
           "t": "The Love Co",
           "h": "https://theloveco.in/",
           "i": "icons/acf8e664f12e.png"
+         },
+         {
+          "t": "H.I.M | Handsome Indian Man",
+          "h": "https://himscience.com/",
+          "i": "icons/413b12ae4493.png"
          }
         ],
         "children": []
@@ -13150,6 +13175,11 @@
       "t": "Locally",
       "h": "https://locallyai.app/",
       "i": "icons/92f1da113355.png"
+     },
+     {
+      "t": "SurfSense · GitHub",
+      "h": "https://github.com/MODSetter/SurfSense",
+      "i": "icons/99cd2175108d.png"
      }
     ],
     "children": [

@@ -1,9 +1,9 @@
 {
  "id": "ungoogled",
  "title": "Ungoogled Bookmarks",
- "updated": "2026-11-24 04:13 UTC",
+ "updated": "2026-12-08 07:53 UTC",
  "source": "ungoogled.html",
- "links": 417,
+ "links": 418,
  "tree": {
   "name": "",
   "path": [],
@@ -1994,6 +1994,21 @@
         "i": "icons/247d76b56107.png"
        },
        {
+        "t": "MSPortals",
+        "h": "https://msportals.io/",
+        "i": "icons/e14a0ade29c6.png"
+       },
+       {
+        "t": "PowerCFG",
+        "h": "https://www.windowscentral.com/how-use-powercfg-control-power-settings-windows-10",
+        "i": "icons/1cc701f7fd9e.png"
+       },
+       {
+        "t": "Robocopy",
+        "h": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/robocopy",
+        "i": "icons/abdeed69e00f.png"
+       },
+       {
         "t": "Troubleshooting",
         "h": "https://learn.microsoft.com/en-gb/troubleshoot/windows-client/performance/stop-error-or-blue-screen-error-troubleshooting",
         "i": "icons/abdeed69e00f.png"
@@ -2007,16 +2022,6 @@
         "t": "WinRE - Pureinfotech",
         "h": "https://pureinfotech.com/enable-disable-winre-windows-11/",
         "i": "icons/a3083d781e48.png"
-       },
-       {
-        "t": "PowerCFG",
-        "h": "https://www.windowscentral.com/how-use-powercfg-control-power-settings-windows-10",
-        "i": "icons/1cc701f7fd9e.png"
-       },
-       {
-        "t": "Robocopy",
-        "h": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/robocopy",
-        "i": "icons/abdeed69e00f.png"
        }
       ],
       "children": []
