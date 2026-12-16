@@ -1,9 +1,11 @@
 @echo off
 :: ==========================================================================
 ::  HomePage - SETUP  (Windows, run once on a new machine)
-::    1. Checks that Python 3 is available (installs it with winget if needed)
+::    1. Checks that Python 3 is available (installs with winget if needed)
 ::    2. Creates the folders the updater expects
-::    3. Generates the data/search index from whatever is already in Bk\
+::    3. Generates pages/search data from whatever is already in Bk\
+::
+::  After setup, use update.bat whenever you add a new bookmark export.
 :: ==========================================================================
 setlocal enabledelayedexpansion
 cd /d "%~dp0"
@@ -27,8 +29,13 @@ if not exist fav\icons mkdir fav\icons
 echo  [i] Generating pages / search data ...
 %PY% bookmark_parser.py
 if errorlevel 1 (
-    echo  [i] No exports found yet. Paste a bookmark export into Bk\ and run update.bat.
+    echo.
+    echo  [i] No bookmark export found yet.
+    echo      Paste a browser bookmark export into this folder (or Bk\), then run update.bat.
 ) else (
-    echo  [ok] Setup complete. Double-click index.html to open your homepage.
+    echo.
+    echo  [ok] Setup complete.
+    echo      Open index.html to view the homepage.
+    echo      Next time: paste export, run update.bat, then deploy manually with git.
 )
 pause

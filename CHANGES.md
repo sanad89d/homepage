@@ -3,6 +3,20 @@
 All notable changes to this homepage. Versions follow the `VERSION` constant in
 `bookmark_parser.py`.
 
+## 1.1.1 - 2026-05-15
+
+### Added
+- **Folder share links**: every bookmark folder header now has a small link icon
+  (left of the folder name, revealed on hover/focus) that copies a direct deep
+  link to that folder (e.g. `favorites.html#f=Favorites%20bar%20%E2%80%BA%20Personal%20%E2%80%BA%20Clothing`).
+  A toast confirms copy; the icon hides after copy. Works on top-level and
+  nested folder headers and on `file://` pages.
+
+### Changed
+- `update.bat`/`update.sh`/`setup.bat`/`setup.sh` refreshed: clearer messaging,
+  consistent folder creation, explicit local-only/deploy-manual notes, and
+  safer Windows quoting.
+
 ## 1.1.0 — 2026-11-23
 
 ### Added

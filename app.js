@@ -353,18 +353,79 @@
   }
 
   /* ------------------------- tree rendering -------------------------- */
+  async function copyText(text) {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      try { await navigator.clipboard.writeText(text); return true; } catch (e) { /* fallback below */ }
+    }
+    const ta = document.createElement("textarea");
+    ta.value = text;
+    ta.setAttribute("readonly", "");
+    ta.style.position = "fixed";
+    ta.style.left = "-9999px";
+    document.body.appendChild(ta);
+    ta.select();
+    let ok = false;
+    try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+    ta.remove();
+    return ok;
+  }
+
+  let toastEl, toastTimer;
+  function showToast(msg) {
+    if (!toastEl) {
+      toastEl = document.createElement("div");
+      toastEl.className = "copy-toast";
+      toastEl.setAttribute("role", "status");
+      toastEl.setAttribute("aria-live", "polite");
+      toastEl.setAttribute("aria-atomic", "true");
+      document.body.appendChild(toastEl);
+    }
+    toastEl.textContent = msg;
+    toastEl.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => toastEl.classList.remove("show"), 1600);
+  }
+
   function folderHead(name, path, depth = 1) {
     const head = document.createElement("div");
     head.className = "folder-head";
     head.appendChild(Object.assign(document.createElement("span"), {
       textContent: name || "Links"
     }));
+    const pathStr = (path || []).filter(Boolean).join(" › ");
     // breadcrumb only on top-level sections; nested threads stay clean
-    const crumb = depth === 1 ? (path || []).filter(Boolean).join(" › ") : "";
+    const crumb = depth === 1 ? pathStr : "";
     if (crumb) {
       head.appendChild(Object.assign(document.createElement("span"), {
         className: "crumb", textContent: crumb
       }));
+    }
+    // share/copy deep-link for every folder header (hidden until hover/focus)
+    if (pathStr) {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "copy-link-btn";
+      btn.title = "Copy link to this folder";
+      btn.setAttribute("aria-label", `Copy link to ${name || "folder"}`);
+      btn.innerHTML = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false">'
+        + '<path fill="currentColor" d="M3.9 12A3.1 3.1 0 0 1 7 8.9h3V7H7a5 5 0 1 0 0 10h3v-1.9H7A3.1 3.1 0 0 1 3.9 12Zm4.6 1h7v-2h-7v2ZM17 7h-3v1.9h3a3.1 3.1 0 1 1 0 6.2h-3V17h3a5 5 0 1 0 0-10Z"/>'
+        + '</svg>';
+      btn.addEventListener("click", async (e) => {
+        e.preventDefault();
+        e.stopPropagation();
+        const url = location.href.split("#")[0] + "#f=" + encodeURIComponent(pathStr);
+        const ok = await copyText(url);
+        btn.classList.toggle("copied", ok);
+        btn.title = ok ? "Copied" : "Copy failed";
+        showToast(ok ? "Folder link copied" : "Could not copy link");
+        clearTimeout(btn._t);
+        btn._t = setTimeout(() => {
+          btn.classList.remove("copied");
+          btn.title = "Copy link to this folder";
+          btn.blur(); // hide the icon again after copying
+        }, 1400);
+      });
+      head.appendChild(btn);
     }
     return head;
   }

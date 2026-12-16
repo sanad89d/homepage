@@ -1,8 +1,12 @@
-#!/usr/bin/env bash
-# HomePage - SETUP (Linux / macOS / WSL, run once on a new machine)
-#   1. Checks that Python 3 is available
-#   2. Creates the folders the updater expects
-#   3. Generates the data/search index from whatever is already in Bk/
+﻿#!/usr/bin/env bash
+# ==========================================================================
+#  HomePage - SETUP  (Linux / macOS / WSL, run once on a new machine)
+#    1. Checks that Python 3 is available
+#    2. Creates the folders the updater expects
+#    3. Generates pages/search data from whatever is already in Bk/
+#
+#  After setup, use update.sh whenever you add a new bookmark export.
+# ==========================================================================
 set -e
 cd "$(dirname "$0")"
 
@@ -17,7 +21,12 @@ mkdir -p Bk data fav/icons
 
 echo "[i] Generating pages / search data ..."
 if python3 bookmark_parser.py; then
-  echo "[ok] Setup complete. Open index.html in your browser."
+  echo
+  echo "[ok] Setup complete."
+  echo "    Open index.html to view the homepage."
+  echo "    Next time: paste export, run update.sh, then deploy manually with git."
 else
-  echo "[i] No exports found yet. Put a bookmark export in Bk/ and run update.sh."
+  echo
+  echo "[i] No bookmark export found yet."
+  echo "    Put a browser bookmark export in this folder (or Bk/), then run update.sh."
 fi

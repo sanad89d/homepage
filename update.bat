@@ -1,13 +1,13 @@
 @echo off
 :: ==========================================================================
-::  HomePage — UPDATE  (Windows)
+::  HomePage - UPDATE  (Windows)
 ::  Run this after every bookmark update:
-::    1. Collects any bookmark export you pasted into this ROOT folder into Bk\
+::    1. Collects any bookmark export pasted into this ROOT folder into Bk\
 ::       (export files are moved into Bk\ automatically)
-::    2. Re-parses every *.html export inside Bk\ and regenerates the pages
-::    3. Rebuilds the search index (data\*.json, data\trees.js, index.html embed)
-::    4. Stores every favicon locally in fav\
-::    5. Finishes — git commit/push is done manually by you
+::    2. Re-parses every *.html export inside Bk\ and regenerates pages
+::    3. Rebuilds search/data (data/*.json, data/trees.js, index.html embed)
+::    4. Downloads/stores favicons locally in fav\icons\
+::    5. Local only - git commit/push is done manually by you
 :: ==========================================================================
 setlocal enabledelayedexpansion
 cd /d "%~dp0"
@@ -23,19 +23,23 @@ if not defined PY (
 )
 echo  [ok] Using %PY%
 
+if not exist Bk mkdir Bk
+if not exist data mkdir data
+if not exist fav\icons mkdir fav\icons
+
 echo.
 echo ================ HomePage update ================
 %PY% bookmark_parser.py
 if errorlevel 1 (
-    echo  [!] parser failed — nothing pushed.
+    echo  [!] Parser failed - nothing changed by git.
     pause
     exit /b 1
 )
 
-:: ---------- done (git is handled manually) ----------
 echo.
 echo ================ UPDATE DONE ================
-echo  Pages, search index and favicons regenerated locally.
-echo  Deploy manually when ready:  git add -A ^&^& git commit ^&^& git push
+echo  Pages, search index, deep links and favicons regenerated locally.
+echo  Verify: open index.html (or any bookmark page) in your browser.
+echo  Deploy manually when ready:  git add -A ^&^& git commit -m "Bookmark update" ^&^& git push
 echo.
 pause

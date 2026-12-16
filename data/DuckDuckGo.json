@@ -1,7 +1,7 @@
 {
  "id": "DuckDuckGo",
  "title": "DuckDuckGo Favorites",
- "updated": "2026-12-08 07:53 UTC",
+ "updated": "2026-12-16 15:48 UTC",
  "source": "DuckDuckGo.html",
  "links": 1965,
  "tree": {
@@ -5069,7 +5069,7 @@
        {
         "t": "Sourcetreeapp",
         "h": "https://www.sourcetreeapp.com/",
-        "i": "icons/d819ffbea136.png"
+        "i": "icons/d819ffbea136.svg"
        },
        {
         "t": "SublimeMerge",
@@ -5986,7 +5986,7 @@
          {
           "t": "Mox",
           "h": "https://www.xmox.nl/",
-          "i": "icons/296a75015282.png"
+          "i": "icons/296a75015282.svg"
          },
          {
           "t": "Mox · GitHub",
@@ -11382,7 +11382,7 @@
      {
       "t": "DigiTurtle",
       "h": "https://www.digiturtle.co.uk/",
-      "i": "icons/c56797c05220.png"
+      "i": "icons/c56797c05220.svg"
      },
      {
       "t": "adminportals.cloud",

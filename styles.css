@@ -298,15 +298,106 @@ h1, h2, h3 {
   font-weight: 600;
   color: var(--on-primary-container);
   display: flex;
-  flex-direction: column;
-  gap: 2px;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 4px 10px;
 }
+.folder-card > .folder-head .crumb { width: 100%; }
 .folder-card .crumb {
   font-size: 0.72rem;
   font-weight: 500;
   color: var(--on-surface-variant);
   text-align: center;
   letter-spacing: 0.02em;
+}
+
+/* per-folder share/copy link — icon only, hidden until hover/focus */
+.copy-link-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 0;
+  padding: 4px 0;
+  margin: 0;
+  border: 1px solid transparent;
+  border-radius: var(--radius-pill);
+  background: transparent;
+  color: var(--on-surface-variant);
+  font: inherit;
+  cursor: pointer;
+  opacity: 0;
+  overflow: hidden;
+  pointer-events: none;
+  transform: translateY(2px);
+  transition: opacity 0.18s ease, transform 0.18s ease, background 0.18s ease, color 0.18s ease, width 0.18s ease, padding 0.18s ease, margin 0.18s ease;
+}
+/* icon on the left side of the folder name */
+.folder-card > .folder-head > .copy-link-btn {
+  position: static;
+  order: -1;
+  flex: 0 0 auto;
+}
+/* nested headers stay left-aligned */
+.folder-card.nested > .folder-head { justify-content: flex-start; }
+.folder-card.nested > .folder-head > .copy-link-btn {
+  position: static;
+  order: -1;
+}
+.copy-link-btn svg { width: 18px; height: 18px; flex-shrink: 0; display: block; }
+.folder-head:hover .copy-link-btn,
+.folder-head:focus-within .copy-link-btn,
+.copy-link-btn:focus-visible {
+  width: 28px;
+  padding: 4px;
+  margin: 0 6px 0 0;
+  opacity: 1;
+  overflow: visible;
+  pointer-events: auto;
+  transform: translateY(0);
+}
+.copy-link-btn:hover {
+  background: var(--primary-container);
+  color: var(--on-primary-container);
+}
+.copy-link-btn:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+.copy-link-btn.copied {
+  color: var(--primary);
+  border-color: var(--outline-variant);
+  background: var(--primary-container);
+}
+@media (hover: none) {
+  .copy-link-btn { opacity: 0.72; pointer-events: auto; transform: none; }
+}
+
+/* small toast feedback for copy action */
+.copy-toast {
+  position: fixed;
+  left: 50%;
+  bottom: 24px;
+  transform: translateX(-50%) translateY(10px);
+  background: var(--glass-bg);
+  color: var(--on-surface);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--glass-shadow);
+  backdrop-filter: blur(16px) saturate(1.4);
+  -webkit-backdrop-filter: blur(16px) saturate(1.4);
+  padding: 10px 16px;
+  border-radius: var(--radius-pill);
+  font-size: 0.9rem;
+  font-weight: 500;
+  z-index: 1200;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+.copy-toast.show {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
 }
 
 /* nested sub-folders — reddit comment thread style */

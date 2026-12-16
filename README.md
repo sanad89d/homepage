@@ -16,7 +16,7 @@ from your browser exports** — you never hand-edit HTML anymore.
 | `bookmark_parser.py` | The engine: parses `Bk/` → everything else |
 | `setup.bat` / `setup.sh` | One-time setup on a new machine |
 | `update.bat` / `update.sh` | Run every time you update bookmarks |
-| `CHANGES.md` | Version history (current version: **1.1.0**) |
+| `CHANGES.md` | Version history (current version: **1.1.1**) |
 
 The project is tracked in git; the `update.*` scripts never commit, so you stay
 in control of what gets published.

@@ -1,9 +1,9 @@
 {
  "id": "bookmarks",
  "title": "Brave Bookmarks",
- "updated": "2026-12-08 07:53 UTC",
+ "updated": "2026-12-16 15:48 UTC",
  "source": "bookmarks.html",
- "links": 7018,
+ "links": 7040,
  "tree": {
   "name": "",
   "path": [],
@@ -966,6 +966,16 @@
         "t": "Zoho Scanner",
         "h": "https://www.zoho.com/zohoscanner/",
         "i": "icons/3942a4e8fa60.png"
+       },
+       {
+        "t": "Maglev",
+        "h": "https://harshdayal.dev/maglev",
+        "i": "icons/d6836582ec1e.png"
+       },
+       {
+        "t": "Maglev · GitHub",
+        "h": "https://github.com/Kaos599/Maglev",
+        "i": "icons/99cd2175108d.png"
        }
       ],
       "children": []
@@ -1892,6 +1902,11 @@
     ],
     "links": [
      {
+      "t": "CricHD",
+      "h": "https://crichd.mobile/",
+      "i": "icons/df2be9ead9ae.png"
+     },
+     {
       "t": "DistroTV",
       "h": "https://distro.tv/",
       "i": "icons/fcd6f5877d98.png"
@@ -2782,8 +2797,8 @@
       "links": [
        {
         "t": "4KHDHub",
-        "h": "https://4khdhub.one/",
-        "i": "icons/42b2dd9495cc.png"
+        "h": "https://4khdhub.lol/",
+        "i": "icons/4332e396eac2.png"
        },
        {
         "t": "BollyFlix",
@@ -2797,8 +2812,8 @@
        },
        {
         "t": "Cinemaluxe",
-        "h": "https://cinemalux.motorcycles/",
-        "i": "icons/16bf17fd35bb.png"
+        "h": "https://cinemalux.courses/",
+        "i": "icons/815adf7511a2.png"
        },
        {
         "t": "CineVood",
@@ -2812,8 +2827,8 @@
        },
        {
         "t": "DesireMovies",
-        "h": "https://1desiremovies.blog/",
-        "i": "icons/ca750cbf04e7.png"
+        "h": "https://1desiremovies.biz/",
+        "i": "icons/442c67cdc065.png"
        },
        {
         "t": "Downloadhub",
@@ -2822,13 +2837,13 @@
        },
        {
         "t": "ExtraFlix",
-        "h": "https://e14.extraflix.mobi/",
-        "i": "icons/5ca0c7774076.png"
+        "h": "https://e15.extraflix.mobi/",
+        "i": "icons/6cece7824435.png"
        },
        {
         "t": "HDHub4u",
-        "h": "https://new17.hdhub4u.cl/",
-        "i": "icons/6af7b3650016.png"
+        "h": "https://new18.hdhub4u.cl/",
+        "i": "icons/b02f15713548.png"
        },
        {
         "t": "HindMovie",
@@ -2837,18 +2852,18 @@
        },
        {
         "t": "India4Movies",
-        "h": "https://go4.india4movies.click/",
-        "i": "icons/9fc9462023f7.png"
+        "h": "https://go6.india4movies.click/",
+        "i": "icons/245f48944657.png"
        },
        {
         "t": "MoviesDrive",
-        "h": "https://new5.moviesdrive.cyou/",
-        "i": "icons/35adf4af2cba.png"
+        "h": "https://new6.moviesdrive.cyou/",
+        "i": "icons/aad576fbef9d.png"
        },
        {
         "t": "MoviesFD",
-        "h": "https://3moviesfd.site/latest",
-        "i": "icons/1836bdd14d32.png"
+        "h": "https://3moviesfd.cyou/latest",
+        "i": "icons/c18f9f9d46ed.png"
        },
        {
         "t": "MoviesMod",
@@ -2857,13 +2872,13 @@
        },
        {
         "t": "MoviesLeech",
-        "h": "https://moviesleech.help/",
-        "i": "icons/43fa93f2874e.png"
+        "h": "https://moviesleech.baby/",
+        "i": "icons/086e221f9f00.png"
        },
        {
         "t": "Multimovies",
-        "h": "https://m1.multimovies.courses/",
-        "i": "icons/314b8baa0f5c.png"
+        "h": "https://m1.multimovies.bar/",
+        "i": "icons/d42217080bdc.png"
        },
        {
         "t": "OlaMovies",
@@ -2872,8 +2887,8 @@
        },
        {
         "t": "SSRMovies",
-        "h": "https://site5.ssrmovies.page/",
-        "i": "icons/340b694a9969.png"
+        "h": "https://site7.ssrmovies.page/",
+        "i": "icons/b1c5fab10c1d.png"
        },
        {
         "t": "TamilBlasters",
@@ -2887,8 +2902,8 @@
        },
        {
         "t": "TamilMV",
-        "h": "https://www.1tamilmv.money/",
-        "i": "icons/0c37c9d7fe09.png"
+        "h": "https://www.1tamilmv.de/",
+        "i": "icons/e60d9fc714e5.png"
        },
        {
         "t": "TheMoviesBoss",
@@ -2897,13 +2912,13 @@
        },
        {
         "t": "TheMoviesFlix",
-        "h": "https://themoviesflix.xin/",
-        "i": "icons/89e2d66f80f8.png"
+        "h": "https://themoviesflix.rip/",
+        "i": "icons/a0e7142c692b.png"
        },
        {
         "t": "Vegamovies",
-        "h": "https://vegamovies.latino/",
-        "i": "icons/904a2192501c.png"
+        "h": "https://vegamoviez.cv/",
+        "i": "icons/b807e0bc28d6.png"
        },
        {
         "t": "YIFY",
@@ -4799,8 +4814,13 @@
       "links": [
        {
         "t": "1377x",
-        "h": "https://www.1377x.to/",
-        "i": "icons/e0bfdc7b55ef.png"
+        "h": "https://www.1377x.is/",
+        "i": "icons/a2acfa0bbcd3.png"
+       },
+       {
+        "t": "Down2Seed",
+        "h": "https://down2seed.org/",
+        "i": "icons/8b3051bc9611.png"
        },
        {
         "t": "EXT",
@@ -4813,9 +4833,19 @@
         "i": "icons/d0397fc9c4a1.png"
        },
        {
+        "t": "FileMood",
+        "h": "https://filemood.com/",
+        "i": "icons/c95ca4fda482.png"
+       },
+       {
         "t": "Glo",
         "h": "https://gtorrents.com/",
         "i": "icons/a517a8cda1d2.png"
+       },
+       {
+        "t": "Knaben",
+        "h": "https://knaben.org/",
+        "i": "icons/4e5cc4136a5b.png"
        },
        {
         "t": "LimeTorrents",
@@ -4823,14 +4853,29 @@
         "i": "icons/117bcd083cf0.png"
        },
        {
+        "t": "Made2Seed",
+        "h": "https://made2seed.org/",
+        "i": "icons/dd5b34ace2c9.png"
+       },
+       {
         "t": "MagnetDL",
-        "h": "https://magnetdl.homes/",
-        "i": "icons/71f17824628c.png"
+        "h": "https://magnetdl.co/",
+        "i": "icons/ad9b954d12d3.png"
        },
        {
         "t": "Nyaa",
         "h": "https://nyaa.land/",
         "i": "icons/9c756250a976.png"
+       },
+       {
+        "t": "Pirate'sParadise",
+        "h": "https://piratesparadise.org/",
+        "i": "icons/392ba0440ca2.png"
+       },
+       {
+        "t": "PirateBay",
+        "h": "https://thepiratebay.org/index.html",
+        "i": "icons/04214a5abf24.png"
        },
        {
         "t": "PreDB",
@@ -4863,14 +4908,14 @@
         "i": "icons/62752d08f95a.png"
        },
        {
-        "t": "The Pirate Bay",
-        "h": "https://thepiratebay.org/index.html",
-        "i": "icons/04214a5abf24.png"
+        "t": "ThePirateBay",
+        "h": "https://www.piratebay-proxy.com/",
+        "i": "icons/51fab833442e.png"
        },
        {
         "t": "Torlock",
-        "h": "https://en.torlock-official.live/home",
-        "i": "icons/67ce72fdc8b0.png"
+        "h": "https://torlock-official.live/",
+        "i": "icons/92d69cfbd0ba.png"
        },
        {
         "t": "Torrent-Paradise",
@@ -4878,9 +4923,14 @@
         "i": "icons/5aef3ff55e60.png"
        },
        {
+        "t": "TorrentDownloads",
+        "h": "https://www.torrentdownloads.pro/",
+        "i": "icons/815ed5a8f2b6.png"
+       },
+       {
         "t": "TorrentGalaxy",
-        "h": "https://en.torrentgalaxy-official.is/",
-        "i": "icons/4c4ad9d34195.png"
+        "h": "https://torrentgalaxy-official.is/",
+        "i": "icons/24b5ff91bb0d.png"
        },
        {
         "t": "Torrenting",
@@ -4888,14 +4938,14 @@
         "i": "icons/a26149a3f5e7.png"
        },
        {
+        "t": "TorrentQuest",
+        "h": "https://torrentquest.com/",
+        "i": "icons/fec39a8ac775.png"
+       },
+       {
         "t": "TorrentSeeker",
         "h": "https://torrentseeker.com/",
         "i": "icons/a07c47fcf3ee.png"
-       },
-       {
-        "t": "BTSearch",
-        "h": "https://www.btsearch.love/en",
-        "i": "icons/0c4a6903a561.png"
        },
        {
         "t": "UIndex",
@@ -4903,34 +4953,14 @@
         "i": "icons/aeb89da07c98.png"
        },
        {
-        "t": "Pirate'sParadise",
-        "h": "https://piratesparadise.org/",
-        "i": "icons/392ba0440ca2.png"
+        "t": "tpb",
+        "h": "https://tpb.party/",
+        "i": "icons/116f00fb7a51.png"
        },
        {
-        "t": "FileMood",
-        "h": "https://filemood.com/",
-        "i": "icons/c95ca4fda482.png"
-       },
-       {
-        "t": "TorrentQuest",
-        "h": "https://torrentquest.com/",
-        "i": "icons/fec39a8ac775.png"
-       },
-       {
-        "t": "Knaben",
-        "h": "https://knaben.org/",
-        "i": "icons/4e5cc4136a5b.png"
-       },
-       {
-        "t": "TorrentDownloads",
-        "h": "https://www.torrentdownloads.pro/",
-        "i": "icons/815ed5a8f2b6.png"
-       },
-       {
-        "t": "ThePirateBay",
-        "h": "https://www.piratebay-proxy.com/",
-        "i": "icons/51fab833442e.png"
+        "t": "yts",
+        "h": "https://yts.vg/",
+        "i": "icons/a7a54b99ad20.png"
        }
       ],
       "children": []
@@ -8215,6 +8245,11 @@
         "t": "ShareTheFiles",
         "h": "https://sharethefiles.com/tools",
         "i": "icons/b3f38e3a9ea2.png"
+       },
+       {
+        "t": "Tools | Keep",
+        "h": "https://keep.md/tools",
+        "i": "icons/f8a9cfba9a65.png"
        }
       ],
       "children": []
@@ -10923,14 +10958,14 @@
       "i": "icons/64e1e6e9ae6e.png"
      },
      {
-      "t": "OpenSource Alternatives",
-      "h": "https://www.opensourcealternative.to/",
-      "i": "icons/742820b15472.png"
+      "t": "OpenSource",
+      "h": "https://opensource.builders/",
+      "i": "icons/1f3bb25a3d90.png"
      },
      {
-      "t": "OpenSourceAgenda",
-      "h": "https://www.opensourceagenda.com/",
-      "i": "icons/d6405603bbb2.png"
+      "t": "OpenSourceAlt",
+      "h": "https://openalternative.co/",
+      "i": "icons/c1eff1caf813.png"
      },
      {
       "t": "osalt",
@@ -10956,6 +10991,11 @@
       "t": "SaaSHub",
       "h": "https://www.saashub.com/",
       "i": "icons/52f1caf9f843.png"
+     },
+     {
+      "t": "Self-Hosted",
+      "h": "https://selfh.st/apps/",
+      "i": "icons/280469316d20.png"
      },
      {
       "t": "Similar | fmhy",
@@ -11011,11 +11051,6 @@
       "t": "WebsiteHunt",
       "h": "https://www.websitehunt.co/",
       "i": "icons/227cc49fe55d.png"
-     },
-     {
-      "t": "Self-Hosted",
-      "h": "https://selfh.st/apps/",
-      "i": "icons/280469316d20.png"
      }
     ],
     "children": []
@@ -16868,6 +16903,11 @@
       ],
       "links": [
        {
+        "t": "AutoClicker",
+        "h": "https://www.tkosoft.com/products/tko-auto-clicker/",
+        "i": "icons/e7711b03a0d4.png"
+       },
+       {
         "t": "Axife",
         "h": "https://www.axife.com/",
         "i": "icons/190346483722.png"
@@ -16949,18 +16989,18 @@
        },
        {
         "t": "TinyTask",
-        "h": "https://www.tinytask.net/",
-        "i": "icons/fc5d189b0455.png"
+        "h": "https://tinytask.net/",
+        "i": "icons/1f929db08168.png"
        },
        {
-        "t": "TinyTask",
-        "h": "https://thetinytask.com/",
-        "i": "icons/4c32ed787ecd.png"
+        "t": "CrossMacro",
+        "h": "https://alper-han.github.io/CrossMacro/",
+        "i": "icons/f05999a01b9d.png"
        },
        {
-        "t": "AutoClicker",
-        "h": "https://www.tkosoft.com/products/tko-auto-clicker/",
-        "i": "icons/e7711b03a0d4.png"
+        "t": "CrossMacro · GitHub",
+        "h": "https://github.com/alper-han/CrossMacro",
+        "i": "icons/99cd2175108d.png"
        }
       ],
       "children": []
@@ -18830,6 +18870,11 @@
           "i": "icons/b2838eebcebe.png"
          },
          {
+          "t": "MyPDFMaster",
+          "h": "https://mypdfmaster.com/",
+          "i": "icons/5b92a683488f.png"
+         },
+         {
           "t": "PDF Candy",
           "h": "https://pdfcandy.com/",
           "i": "icons/b51d43e58a41.png"
@@ -18953,6 +18998,11 @@
           "t": "Web2PDF",
           "h": "https://www.web2pdfconvert.com/",
           "i": "icons/721249a211cf.png"
+         },
+         {
+          "t": "PDFStudio",
+          "h": "https://pdfstudio.website/",
+          "i": "icons/383d189b359f.png"
          }
         ],
         "children": []
@@ -26386,6 +26436,11 @@
         "t": "wowroms.com",
         "h": "https://wowroms.com/en/",
         "i": "icons/e2641fa73083.png"
+       },
+       {
+        "t": "LoLSuite",
+        "h": "https://lolroms.com/",
+        "i": "icons/3ceb6767c3d2.png"
        }
       ],
       "children": []
@@ -26483,6 +26538,11 @@
       "t": "Viewri",
       "h": "https://viewri.com/",
       "i": "icons/303a57f7fd37.png"
+     },
+     {
+      "t": "socialix.io",
+      "h": "https://socialix.io/",
+      "i": "icons/540652e9644a.png"
      }
     ],
     "children": [
@@ -27037,14 +27097,9 @@
       ],
       "links": [
        {
-        "t": "LetMeWatchNow",
-        "h": "https://letmewatchnow.com/",
-        "i": "icons/c7d3a32d723f.png"
-       },
-       {
-        "t": "puzzledujour",
-        "h": "https://puzzledujour.fr/",
-        "i": "icons/82e2bc6866df.png"
+        "t": "snaptik.monster",
+        "h": "https://snaptik.monster/",
+        "i": "icons/f82c922c4caa.png"
        },
        {
         "t": "Qload",
@@ -27052,8 +27107,8 @@
         "i": "icons/8dc5c9087d7c.png"
        },
        {
-        "t": "SaveFrom TikTok",
-        "h": "https://en1.savefrom.net/14sU/download-from-tiktok",
+        "t": "SaveFrom",
+        "h": "https://en1.savefrom.net/16Em/download-from-tiktok",
         "i": "icons/2b7e9f9e76c1.png"
        },
        {
@@ -27068,7 +27123,7 @@
        },
        {
         "t": "SnapTik",
-        "h": "https://snaptik.app/en2",
+        "h": "https://snaptik.app/en3",
         "i": "icons/0f84533d6bff.png"
        },
        {
@@ -27097,6 +27152,16 @@
         "i": "icons/55fa0c2976c2.png"
        },
        {
+        "t": "MusicalDown",
+        "h": "https://musicaldown.com/en",
+        "i": "icons/2c1aee991b38.png"
+       },
+       {
+        "t": "tikup.me | Audio",
+        "h": "https://tikup.me/en/download-music/",
+        "i": "icons/09dca80a46e6.png"
+       },
+       {
         "t": "TikVib",
         "h": "https://www.tikvib.com/",
         "i": "icons/dbfc21936691.png"
@@ -27110,16 +27175,6 @@
         "t": "Urlebird",
         "h": "https://urlebird.com/",
         "i": "icons/fde0558c2641.png"
-       },
-       {
-        "t": "TikTok MusicalDown",
-        "h": "https://musicaldown.com/en",
-        "i": "icons/2c1aee991b38.png"
-       },
-       {
-        "t": "tikup.me | Audio",
-        "h": "https://tikup.me/en/download-music/",
-        "i": "icons/09dca80a46e6.png"
        }
       ],
       "children": []
@@ -27188,6 +27243,11 @@
         "i": "icons/c91cef953c90.png"
        },
        {
+        "t": "Twitsave",
+        "h": "https://twitsave.com/en",
+        "i": "icons/54b8954fb066.png"
+       },
+       {
         "t": "Twitter Downloader",
         "h": "https://qload.info/twitter-downloader",
         "i": "icons/8dc5c9087d7c.png"
@@ -27203,9 +27263,14 @@
         "i": "icons/26611d74c2d3.png"
        },
        {
-        "t": "Twitsave",
-        "h": "https://twitsave.com/en",
-        "i": "icons/54b8954fb066.png"
+        "t": "X-Search",
+        "h": "https://socialix.io/x-search",
+        "i": "icons/540652e9644a.png"
+       },
+       {
+        "t": "TwitterViewer",
+        "h": "https://xtwitterviewer.com/",
+        "i": "icons/a82e52a22086.png"
        }
       ],
       "children": []
@@ -28108,6 +28173,16 @@
         "i": "icons/df7b81984d6e.png"
        },
        {
+        "t": "InfomaniakMail",
+        "h": "https://www.infomaniak.com/en/ksuite/service-mail",
+        "i": "icons/df7b81984d6e.png"
+       },
+       {
+        "t": "KagiMail",
+        "h": "https://kagimail.com/",
+        "i": "icons/8d11ac0aafcc.png"
+       },
+       {
         "t": "Kistrl",
         "h": "https://kistrl.com/",
         "i": "icons/a17d8c4b0b67.png"
@@ -28211,16 +28286,6 @@
         "t": "Tutanota",
         "h": "https://tuta.com/",
         "i": "icons/0b7f7aeda1ef.png"
-       },
-       {
-        "t": "KagiMail",
-        "h": "https://kagimail.com/",
-        "i": "icons/8d11ac0aafcc.png"
-       },
-       {
-        "t": "InfomaniakMail",
-        "h": "https://www.infomaniak.com/en/ksuite/service-mail",
-        "i": "icons/df7b81984d6e.png"
        }
       ],
       "children": []
@@ -33385,6 +33450,11 @@
       "t": "WritingTools",
       "h": "https://github.com/theJayTea/WritingTools",
       "i": "icons/99cd2175108d.png"
+     },
+     {
+      "t": "ExamPrepKaro",
+      "h": "https://examprepkaro.education.gov.in/",
+      "i": "icons/5fc577b6ef07.png"
      }
     ],
     "children": [
@@ -36214,6 +36284,16 @@
       "i": "icons/2847057cb9b2.png"
      },
      {
+      "t": "Hister",
+      "h": "https://hister.org/",
+      "i": "icons/ab6c67de230a.png"
+     },
+     {
+      "t": "Hister · GitHub",
+      "h": "https://github.com/asciimoo/hister",
+      "i": "icons/99cd2175108d.png"
+     },
+     {
       "t": "Let Me Google",
       "h": "https://googlethatforyou.com/",
       "i": "icons/4cce38b87462.png"
@@ -36297,19 +36377,60 @@
       "t": "You",
       "h": "https://you.com/",
       "i": "icons/d7f378427cd6.png"
-     },
-     {
-      "t": "Hister",
-      "h": "https://hister.org/",
-      "i": "icons/ab6c67de230a.png"
-     },
-     {
-      "t": "Hister · GitHub",
-      "h": "https://github.com/asciimoo/hister",
-      "i": "icons/99cd2175108d.png"
      }
     ],
     "children": [
+     {
+      "name": "Alt",
+      "path": [
+       "Bookmarks bar",
+       "Search",
+       "Alt"
+      ],
+      "links": [
+       {
+        "t": "DuckDuckGo | NoAI",
+        "h": "https://noai.duckduckgo.com/",
+        "i": "icons/a522e7859b92.png"
+       },
+       {
+        "t": "DuckDuckGo Safe",
+        "h": "https://safe.duckduckgo.com/",
+        "i": "icons/4535bb1ed1f4.png"
+       },
+       {
+        "t": "DuckDuckGo No-AI | Safe",
+        "h": "https://safe-noai.duckduckgo.com/",
+        "i": "icons/0481b7ed4dfc.png"
+       },
+       {
+        "t": "Brave NoAI",
+        "h": "https://noai.search.brave.com/",
+        "i": "icons/78bfbcc219b6.png"
+       },
+       {
+        "t": "Brave Safe",
+        "h": "https://safe.search.brave.com/",
+        "i": "icons/04bb78f8ab7a.png"
+       },
+       {
+        "t": "Brave School",
+        "h": "https://school.search.brave.com/",
+        "i": "icons/d3388c0d586d.png"
+       },
+       {
+        "t": "DuckDuckGo Deploy",
+        "h": "https://duckduckgo.com/duckduckgo-help-pages/get-duckduckgo/deploy-duckduckgo",
+        "i": "icons/afb1343ad1b1.png"
+       },
+       {
+        "t": "Brave SubDomain",
+        "h": "https://brave.com/blog/search-subdomains/",
+        "i": "icons/5c1f8cb1ff28.png"
+       }
+      ],
+      "children": []
+     },
      {
       "name": "Archive",
       "path": [
@@ -36604,11 +36725,6 @@
         "t": "DuckDuckGo | html",
         "h": "https://html.duckduckgo.com/html/",
         "i": "icons/ae0ae0e9e90b.png"
-       },
-       {
-        "t": "DuckDuckGo | NoAI",
-        "h": "https://noai.duckduckgo.com/",
-        "i": "icons/a522e7859b92.png"
        },
        {
         "t": "Ghostery",
@@ -37504,6 +37620,11 @@
         "t": "plutosONE",
         "h": "https://www.plutos.one/",
         "i": "icons/e380cc6bdc65.png"
+       },
+       {
+        "t": "Coupon.Dukaan",
+        "h": "https://coupondukaan.vercel.app/",
+        "i": "icons/25f988d46ff1.png"
        }
       ],
       "children": []

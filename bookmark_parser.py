@@ -40,7 +40,7 @@ from pathlib import Path
 # --------------------------------------------------------------------------
 # Configuration
 # --------------------------------------------------------------------------
-VERSION = "1.1.0"
+VERSION = "1.1.1"
 ROOT = Path(__file__).resolve().parent
 BK_DIR = ROOT / "Bk"
 DATA_DIR = ROOT / "data"

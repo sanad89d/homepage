@@ -1,9 +1,9 @@
 {
  "id": "favorites",
  "title": "Edge Favorites",
- "updated": "2026-12-08 07:53 UTC",
+ "updated": "2026-12-16 15:48 UTC",
  "source": "favorites.html",
- "links": 2725,
+ "links": 2728,
  "tree": {
   "name": "",
   "path": [],
@@ -12507,6 +12507,11 @@
       "i": "icons/28efce0539cf.png"
      },
      {
+      "t": "AI Fiesta",
+      "h": "https://aifiesta.ai/",
+      "i": "icons/7a8b5fe5e7e8.png"
+     },
+     {
       "t": "Ai2 PaperFinder",
       "h": "https://paperfinder.allen.ai/chat",
       "i": "icons/019867e3a8ce.png"
@@ -12622,6 +12627,11 @@
       "i": "icons/cd92f83bb47e.png"
      },
      {
+      "t": "Curiosity",
+      "h": "https://curiosity.ai/",
+      "i": "icons/2cb859a044ed.png"
+     },
+     {
       "t": "Devika",
       "h": "https://github.com/stitionai/devika",
       "i": "icons/99cd2175108d.png"
@@ -12692,6 +12702,11 @@
       "i": "icons/61486554d50b.png"
      },
      {
+      "t": "Genspark",
+      "h": "https://www.genspark.ai/",
+      "i": "icons/fc02772194e3.png"
+     },
+     {
       "t": "GenStaq",
       "h": "https://www.genstaq.ai/",
       "i": "icons/7e29310927a3.png"
@@ -12722,6 +12737,11 @@
       "i": "icons/0577bc213012.png"
      },
      {
+      "t": "GoogleSearch",
+      "h": "https://www.google.com/search?udm=50",
+      "i": "icons/0a137b375cc3.png"
+     },
+     {
       "t": "GreyLabs",
       "h": "https://www.greylabs.ai/",
       "i": "icons/2ccf3656926d.png"
@@ -12742,9 +12762,24 @@
       "i": "icons/c8b3ab021b6b.png"
      },
      {
+      "t": "Herdr",
+      "h": "https://herdr.dev/",
+      "i": "icons/119bf710cd9b.png"
+     },
+     {
+      "t": "Herdr · GitHub",
+      "h": "https://github.com/herdrdev/herdr",
+      "i": "icons/99cd2175108d.png"
+     },
+     {
       "t": "Higgsfield",
       "h": "https://higgsfield.ai/",
       "i": "icons/b352f76b3335.png"
+     },
+     {
+      "t": "HuggingBay",
+      "h": "https://huggingbay.xyz/",
+      "i": "icons/c89afd3efcf8.png"
      },
      {
       "t": "Humata",
@@ -12797,6 +12832,11 @@
       "i": "icons/0c81b040f8cd.png"
      },
      {
+      "t": "Locally",
+      "h": "https://locallyai.app/",
+      "i": "icons/92f1da113355.png"
+     },
+     {
       "t": "MagicSlides",
       "h": "https://www.magicslides.app/",
       "i": "icons/7499f96a7d38.png"
@@ -12835,6 +12875,11 @@
       "t": "Minus Zero",
       "h": "https://www.minuszero.ai/",
       "i": "icons/c6d65c769da6.png"
+     },
+     {
+      "t": "Msty Studio",
+      "h": "https://msty.ai/products/studio/",
+      "i": "icons/7d1bdb31fb91.png"
      },
      {
       "t": "Napkin",
@@ -12887,9 +12932,19 @@
       "i": "icons/99cd2175108d.png"
      },
      {
+      "t": "OpenRouter",
+      "h": "https://openrouter.ai/",
+      "i": "icons/2769e33aa5e4.png"
+     },
+     {
       "t": "ora.ai",
       "h": "https://ora.ai/",
       "i": "icons/9ae9fcfa63c6.png"
+     },
+     {
+      "t": "OstrisToolkit · GitHub",
+      "h": "https://github.com/ostris/ai-toolkit",
+      "i": "icons/99cd2175108d.png"
      },
      {
       "t": "Perplexica",
@@ -12932,6 +12987,11 @@
       "i": "icons/c22ec04eab16.png"
      },
      {
+      "t": "read.ai",
+      "h": "https://www.read.ai/",
+      "i": "icons/4f77cb70d614.png"
+     },
+     {
       "t": "Relume",
       "h": "https://www.relume.io/",
       "i": "icons/8c007b3788f5.png"
@@ -12950,6 +13010,11 @@
       "t": "Rezolve",
       "h": "https://www.rezolve.ai/",
       "i": "icons/48b5206c9c66.png"
+     },
+     {
+      "t": "Riverside",
+      "h": "https://riverside.com/",
+      "i": "icons/b8b1c5e3d77a.png"
      },
      {
       "t": "Riverside Transcribe",
@@ -12980,6 +13045,11 @@
       "t": "Semantic Scholar",
       "h": "https://www.semanticscholar.org/",
       "i": "icons/bbf35cb14b77.png"
+     },
+     {
+      "t": "SheetAI",
+      "h": "https://tukoai.com/",
+      "i": "icons/73521c21e84f.png"
      },
      {
       "t": "SheetSolver",
@@ -13015,6 +13085,11 @@
       "t": "Superflows",
       "h": "https://www.superflows.ai/",
       "i": "icons/0294c5f6a4f0.png"
+     },
+     {
+      "t": "SurfSense · GitHub",
+      "h": "https://github.com/MODSetter/SurfSense",
+      "i": "icons/99cd2175108d.png"
      },
      {
       "t": "Tango",
@@ -13067,6 +13142,11 @@
       "i": "icons/9ea47901597a.png"
      },
      {
+      "t": "Used By",
+      "h": "https://used-by.com/",
+      "i": "icons/e28cd0ca48f2.png"
+     },
+     {
       "t": "v0 by Vercel",
       "h": "https://v0.dev/",
       "i": "icons/4466ee7cbc5f.png"
@@ -13107,79 +13187,9 @@
       "i": "icons/3942a4e8fa60.png"
      },
      {
-      "t": "Used By",
-      "h": "https://used-by.com/",
-      "i": "icons/e28cd0ca48f2.png"
-     },
-     {
-      "t": "SheetAI",
-      "h": "https://tukoai.com/",
-      "i": "icons/73521c21e84f.png"
-     },
-     {
-      "t": "read.ai",
-      "h": "https://www.read.ai/",
-      "i": "icons/4f77cb70d614.png"
-     },
-     {
-      "t": "Curiosity",
-      "h": "https://curiosity.ai/",
-      "i": "icons/2cb859a044ed.png"
-     },
-     {
-      "t": "OpenRouter",
-      "h": "https://openrouter.ai/",
-      "i": "icons/2769e33aa5e4.png"
-     },
-     {
-      "t": "Genspark",
-      "h": "https://www.genspark.ai/",
-      "i": "icons/fc02772194e3.png"
-     },
-     {
-      "t": "Riverside",
-      "h": "https://riverside.com/",
-      "i": "icons/b8b1c5e3d77a.png"
-     },
-     {
-      "t": "HuggingBay",
-      "h": "https://huggingbay.xyz/",
-      "i": "icons/c89afd3efcf8.png"
-     },
-     {
-      "t": "Msty Studio",
-      "h": "https://msty.ai/products/studio/",
-      "i": "icons/7d1bdb31fb91.png"
-     },
-     {
-      "t": "OstrisToolkit · GitHub",
-      "h": "https://github.com/ostris/ai-toolkit",
-      "i": "icons/99cd2175108d.png"
-     },
-     {
-      "t": "Herdr",
-      "h": "https://herdr.dev/",
-      "i": "icons/119bf710cd9b.png"
-     },
-     {
-      "t": "Herdr · GitHub",
-      "h": "https://github.com/herdrdev/herdr",
-      "i": "icons/99cd2175108d.png"
-     },
-     {
-      "t": "AI Fiesta",
-      "h": "https://aifiesta.ai/",
-      "i": "icons/7a8b5fe5e7e8.png"
-     },
-     {
-      "t": "Locally",
-      "h": "https://locallyai.app/",
-      "i": "icons/92f1da113355.png"
-     },
-     {
-      "t": "SurfSense · GitHub",
-      "h": "https://github.com/MODSetter/SurfSense",
-      "i": "icons/99cd2175108d.png"
+      "t": "BelfortLabs",
+      "h": "https://belfortlabs.com/",
+      "i": "icons/cc5bd16071d2.png"
      }
     ],
     "children": [
@@ -13670,6 +13680,16 @@
         "i": "icons/3605ff93fe21.png"
        },
        {
+        "t": "Bifrost",
+        "h": "https://www.getmaxim.ai/bifrost",
+        "i": "icons/e3fc40ddf3fd.png"
+       },
+       {
+        "t": "Bifrost | GitHub",
+        "h": "https://github.com/maximhq/bifrost",
+        "i": "icons/99cd2175108d.png"
+       },
+       {
         "t": "Blackbox",
         "h": "https://www.blackbox.ai/",
         "i": "icons/7c5e3f9e68da.png"
@@ -13710,9 +13730,19 @@
         "i": "icons/9e2ae48000fc.png"
        },
        {
+        "t": "Consensus",
+        "h": "https://consensus.app/",
+        "i": "icons/a71777d4176e.png"
+       },
+       {
         "t": "Copilot",
         "h": "https://copilot.microsoft.com/",
         "i": "icons/5352a241dc0e.png"
+       },
+       {
+        "t": "Dark",
+        "h": "https://www.dark.ai/",
+        "i": "icons/dbd16cdb2835.png"
        },
        {
         "t": "DeepSeek",
@@ -13763,6 +13793,11 @@
         "t": "Groq",
         "h": "https://groq.com/",
         "i": "icons/111b8c0d07d1.png"
+       },
+       {
+        "t": "Hix",
+        "h": "https://hix.ai/",
+        "i": "icons/3f384b968195.png"
        },
        {
         "t": "HuggingChat",
@@ -13830,6 +13865,11 @@
         "i": "icons/7089d667a713.png"
        },
        {
+        "t": "Liquid",
+        "h": "https://playground.liquid.ai/login?callbackUrl=%2Fchat",
+        "i": "icons/aa673abcc66c.png"
+       },
+       {
         "t": "LlamaGPT",
         "h": "https://github.com/getumbrel/llama-gpt",
         "i": "icons/99cd2175108d.png"
@@ -13868,6 +13908,11 @@
         "t": "OpenCoder",
         "h": "https://opencoder-llm.github.io/",
         "i": "icons/bcc2467f1ff4.png"
+       },
+       {
+        "t": "OpenRouter",
+        "h": "https://openrouter.ai/chat",
+        "i": "icons/2769e33aa5e4.png"
        },
        {
         "t": "Perplexity",
@@ -13935,6 +13980,11 @@
         "i": "icons/5555820251e0.png"
        },
        {
+        "t": "Skywork",
+        "h": "https://skywork.ai/",
+        "i": "icons/6d19f0d46374.png"
+       },
+       {
         "t": "Venice",
         "h": "https://venice.ai/",
         "i": "icons/79c6eba50d7e.png"
@@ -13950,44 +14000,9 @@
         "i": "icons/50773f837d08.png"
        },
        {
-        "t": "OpenRouter",
-        "h": "https://openrouter.ai/chat",
-        "i": "icons/2769e33aa5e4.png"
-       },
-       {
-        "t": "Consensus",
-        "h": "https://consensus.app/",
-        "i": "icons/a71777d4176e.png"
-       },
-       {
-        "t": "Hix",
-        "h": "https://hix.ai/",
-        "i": "icons/3f384b968195.png"
-       },
-       {
-        "t": "Liquid",
-        "h": "https://playground.liquid.ai/login?callbackUrl=%2Fchat",
-        "i": "icons/aa673abcc66c.png"
-       },
-       {
-        "t": "Bifrost",
-        "h": "https://www.getmaxim.ai/bifrost",
-        "i": "icons/e3fc40ddf3fd.png"
-       },
-       {
-        "t": "Bifrost | GitHub",
-        "h": "https://github.com/maximhq/bifrost",
-        "i": "icons/99cd2175108d.png"
-       },
-       {
-        "t": "Skywork",
-        "h": "https://skywork.ai/",
-        "i": "icons/6d19f0d46374.png"
-       },
-       {
-        "t": "Dark",
-        "h": "https://www.dark.ai/",
-        "i": "icons/dbd16cdb2835.png"
+        "t": "Bel",
+        "h": "https://bel.belfortlabs.com/",
+        "i": "icons/a541eb5ac5af.png"
        }
       ],
       "children": []
