@@ -1,0 +1,21 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Rendered lint screenshots / local design-tool caches
+.hallmark/
+.impeccable/questions/
+.impeccable/mocks/
+.impeccable/reports/
+.impeccable/screenshots/
+
+# Temporary headless-browser test artifacts
+test-*.js
+test-*.html
+test-dom*.txt
+
+# Large personal archives kept alongside the site — not part of the site
+OfficeRTool.zip
+Share.zip
+Soft.w.rar
+Wall.p.zip

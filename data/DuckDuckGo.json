@@ -1,9 +1,9 @@
 {
  "id": "DuckDuckGo",
  "title": "DuckDuckGo Favorites",
- "updated": "2026-12-16 15:48 UTC",
+ "updated": "2026-12-17 04:29 UTC",
  "source": "DuckDuckGo.html",
- "links": 1965,
+ "links": 2100,
  "tree": {
   "name": "",
   "path": [],
@@ -70,6 +70,11 @@
       "t": "will.it.run.ai",
       "h": "https://willitrunai.com/",
       "i": "icons/49de0717bae9.png"
+     },
+     {
+      "t": "MistralVibe",
+      "h": "https://mistral.ai/products/vibe/",
+      "i": "icons/e9d3f0498e66.png"
      }
     ],
     "children": [
@@ -200,6 +205,26 @@
         "t": "Z.ai",
         "h": "https://chat.z.ai/",
         "i": "icons/50773f837d08.png"
+       },
+       {
+        "t": "Bel",
+        "h": "https://bel.belfortlabs.com/",
+        "i": "icons/a541eb5ac5af.png"
+       },
+       {
+        "t": "StepFun",
+        "h": "https://studio.stepfun.ai/",
+        "i": "icons/2afde0d7bc74.png"
+       },
+       {
+        "t": "Mistral",
+        "h": "https://chat.mistral.ai/work",
+        "i": "icons/e9a5c4fc91fe.png"
+       },
+       {
+        "t": "Kimi",
+        "h": "https://www.kimi.ai/",
+        "i": "icons/728dbab1802d.png"
        }
       ],
       "children": []
@@ -461,6 +486,11 @@
         "t": "freebuff · GitHub",
         "h": "https://github.com/CodebuffAI/freebuff",
         "i": "icons/99cd2175108d.png"
+       },
+       {
+        "t": "Strata · GitHub",
+        "h": "https://github.com/niko1221/strata",
+        "i": "icons/99cd2175108d.png"
        }
       ],
       "children": []
@@ -719,6 +749,16 @@
       "i": "icons/cc6757bec609.png"
      },
      {
+      "t": "playlist.tools",
+      "h": "https://playlist.tools/",
+      "i": "icons/56c920fe21cd.png"
+     },
+     {
+      "t": "PlaylistRandomizer",
+      "h": "https://playlist-randomizer.com/",
+      "i": "icons/a2c74580d29d.png"
+     },
+     {
       "t": "Playlists.at",
       "h": "https://playlists.at/youtube/",
       "i": "icons/e4171a294c4e.png"
@@ -787,6 +827,11 @@
       "t": "yt-downloader",
       "h": "https://ytutility.com/youtube-downloader",
       "i": "icons/9050cf969173.png"
+     },
+     {
+      "t": "YT-Playlist",
+      "h": "https://export-youtube-playlist.vercel.app/",
+      "i": "icons/0926db501087.png"
      },
      {
       "t": "yt1s",
@@ -1150,6 +1195,11 @@
         "i": "icons/781f5ba4f441.png"
        },
        {
+        "t": "Gaming  • fmhy",
+        "h": "https://fmhy.net/gaming",
+        "i": "icons/18b21ee76d25.png"
+       },
+       {
         "t": "gogunlocked",
         "h": "https://gogunlocked.com/",
         "i": "icons/9385283d78fd.png"
@@ -1168,11 +1218,6 @@
         "t": "steamrip",
         "h": "https://steamrip.com/",
         "i": "icons/dcf79308244a.png"
-       },
-       {
-        "t": "Gaming  • fmhy",
-        "h": "https://fmhy.net/gaming",
-        "i": "icons/18b21ee76d25.png"
        }
       ],
       "children": []
@@ -1202,8 +1247,8 @@
        },
        {
         "t": "DesireMovies",
-        "h": "https://1desiremovies.blog/",
-        "i": "icons/ca750cbf04e7.png"
+        "h": "https://1desiremovies.biz/",
+        "i": "icons/442c67cdc065.png"
        },
        {
         "t": "DownloadHub",
@@ -1212,8 +1257,8 @@
        },
        {
         "t": "Extraflix",
-        "h": "https://e14.extraflix.mobi/",
-        "i": "icons/5ca0c7774076.png"
+        "h": "https://e15.extraflix.mobi/",
+        "i": "icons/6cece7824435.png"
        },
        {
         "t": "hdhub4u",
@@ -1262,8 +1307,8 @@
        },
        {
         "t": "TamilMV",
-        "h": "https://www.1tamilmv.fr/",
-        "i": "icons/eab7ad486493.png"
+        "h": "https://www.1tamilmv.de/",
+        "i": "icons/e60d9fc714e5.png"
        },
        {
         "t": "Vegamovies",
@@ -1540,9 +1585,9 @@
       ],
       "links": [
        {
-        "t": "Nyaa",
-        "h": "https://nyaa.one/",
-        "i": "icons/e7a793149654.png"
+        "t": "AnimeTosho",
+        "h": "https://animetosho.org/",
+        "i": "icons/70677e824304.png"
        },
        {
         "t": "AniRena",
@@ -1550,9 +1595,9 @@
         "i": "icons/74f8d3ca9a37.png"
        },
        {
-        "t": "AnimeTosho",
-        "h": "https://animetosho.org/",
-        "i": "icons/70677e824304.png"
+        "t": "Nyaa",
+        "h": "https://nyaa.one/",
+        "i": "icons/e7a793149654.png"
        }
       ],
       "children": []
@@ -1566,24 +1611,9 @@
       ],
       "links": [
        {
-        "t": "magnet.diy",
-        "h": "https://magnet.diy/",
-        "i": "icons/4bc2d06a8da9.png"
-       },
-       {
-        "t": "webtor.io",
-        "h": "https://webtor.io/",
-        "i": "icons/3fe250fbf4a9.png"
-       },
-       {
-        "t": "SonicBit",
-        "h": "https://www.sonicbit.net/",
-        "i": "icons/b7386003e2af.png"
-       },
-       {
-        "t": "WebTorrent",
-        "h": "https://webtorrent.io/",
-        "i": "icons/33e53f57234b.png"
+        "t": "btcache.me",
+        "h": "https://btcache.me/",
+        "i": "icons/2a4bc11c50fd.png"
        },
        {
         "t": "Instant.io",
@@ -1591,9 +1621,24 @@
         "i": "icons/ee5528366ba0.png"
        },
        {
-        "t": "btcache.me",
-        "h": "https://btcache.me/",
-        "i": "icons/2a4bc11c50fd.png"
+        "t": "magnet.diy",
+        "h": "https://magnet.diy/",
+        "i": "icons/4bc2d06a8da9.png"
+       },
+       {
+        "t": "SonicBit",
+        "h": "https://www.sonicbit.net/",
+        "i": "icons/b7386003e2af.png"
+       },
+       {
+        "t": "webtor.io",
+        "h": "https://webtor.io/",
+        "i": "icons/3fe250fbf4a9.png"
+       },
+       {
+        "t": "WebTorrent",
+        "h": "https://webtorrent.io/",
+        "i": "icons/33e53f57234b.png"
        }
       ],
       "children": []
@@ -1606,6 +1651,11 @@
        "proxies"
       ],
       "links": [
+       {
+        "t": "knaben",
+        "h": "https://knaben.info/",
+        "i": "icons/0b7730d43eff.png"
+       },
        {
         "t": "yiyf-proxies",
         "h": "https://yifystatus.com/",
@@ -1634,6 +1684,11 @@
     ],
     "links": [
      {
+      "t": "AirCopy.app",
+      "h": "https://aircopy.app/",
+      "i": "icons/1ff3124ea2a7.png"
+     },
+     {
       "t": "AlterSend",
       "h": "https://altersend.com/",
       "i": "icons/88b3e086e530.png"
@@ -1647,6 +1702,11 @@
       "t": "aQRoss",
       "h": "https://aqross.app/",
       "i": "icons/3a7b73e788ed.png"
+     },
+     {
+      "t": "Beam-It",
+      "h": "https://beamfiles.vercel.app/about",
+      "i": "icons/5a388ed6b8d6.png"
      },
      {
       "t": "croc",
@@ -1667,6 +1727,11 @@
       "t": "DashBeam · GitHub",
       "h": "https://github.com/tonyantony300/dashbeam",
       "i": "icons/99cd2175108d.png"
+     },
+     {
+      "t": "DropLink",
+      "h": "https://droplnk.app/s/",
+      "i": "icons/cbbaa08d3ce1.png"
      },
      {
       "t": "file-transfer • fmhy",
@@ -1739,9 +1804,34 @@
       "i": "icons/19442a05a10c.png"
      },
      {
+      "t": "ShareByWiFi",
+      "h": "https://sharebywifi.com/",
+      "i": "icons/61c78b368ffb.png"
+     },
+     {
       "t": "ShareTheFiles",
       "h": "https://sharethefiles.com/",
       "i": "icons/b3f38e3a9ea2.png"
+     },
+     {
+      "t": "Sharrr",
+      "h": "https://www.sharrr.com/",
+      "i": "icons/a2b851a7a524.png"
+     },
+     {
+      "t": "Sharrr · GitHub",
+      "h": "https://github.com/stophecom/sharrr-svelte",
+      "i": "icons/99cd2175108d.png"
+     },
+     {
+      "t": "SimpleShare",
+      "h": "https://szilard2011.github.io/SimpleShare/",
+      "i": "icons/e569cbfc192a.png"
+     },
+     {
+      "t": "SimpleShare · GitHub",
+      "h": "https://github.com/Szilard2011/SimpleShare",
+      "i": "icons/99cd2175108d.png"
      },
      {
       "t": "Simplesync",
@@ -1777,46 +1867,6 @@
       "t": "ZeroFS",
       "h": "https://zerofs.link/",
       "i": "icons/c55fcb3cdbad.png"
-     },
-     {
-      "t": "Sharrr",
-      "h": "https://www.sharrr.com/",
-      "i": "icons/a2b851a7a524.png"
-     },
-     {
-      "t": "Sharrr · GitHub",
-      "h": "https://github.com/stophecom/sharrr-svelte",
-      "i": "icons/99cd2175108d.png"
-     },
-     {
-      "t": "AirCopy.app",
-      "h": "https://aircopy.app/",
-      "i": "icons/1ff3124ea2a7.png"
-     },
-     {
-      "t": "Beam-It",
-      "h": "https://beamfiles.vercel.app/about",
-      "i": "icons/5a388ed6b8d6.png"
-     },
-     {
-      "t": "ShareByWiFi",
-      "h": "https://sharebywifi.com/",
-      "i": "icons/61c78b368ffb.png"
-     },
-     {
-      "t": "SimpleShare",
-      "h": "https://szilard2011.github.io/SimpleShare/",
-      "i": "icons/e569cbfc192a.png"
-     },
-     {
-      "t": "SimpleShare · GitHub",
-      "h": "https://github.com/Szilard2011/SimpleShare",
-      "i": "icons/99cd2175108d.png"
-     },
-     {
-      "t": "DropLink",
-      "h": "https://droplnk.app/s/",
-      "i": "icons/cbbaa08d3ce1.png"
      }
     ],
     "children": [
@@ -1849,6 +1899,11 @@
         "i": "icons/99cd2175108d.png"
        },
        {
+        "t": "SwissTransfer",
+        "h": "https://www.swisstransfer.com/en",
+        "i": "icons/a02ab9d76fb6.png"
+       },
+       {
         "t": "transfer.it",
         "h": "https://transfer.it/start",
         "i": "icons/150c89939304.png"
@@ -1857,11 +1912,6 @@
         "t": "WeTransfer",
         "h": "https://wetransfer.com/",
         "i": "icons/eb9bd395d134.png"
-       },
-       {
-        "t": "SwissTransfer",
-        "h": "https://www.swisstransfer.com/en",
-        "i": "icons/a02ab9d76fb6.png"
        }
       ],
       "children": []
@@ -1965,6 +2015,16 @@
        "apps"
       ],
       "links": [
+       {
+        "t": "ADBCaptain",
+        "h": "https://adb-captain.vercel.app/",
+        "i": "icons/cb2d9b38a809.png"
+       },
+       {
+        "t": "ADBCaptain · GitHub",
+        "h": "https://github.com/eatenlamp/adbcaptain",
+        "i": "icons/99cd2175108d.png"
+       },
        {
         "t": "ArtCraft-android · GitHub",
         "h": "https://github.com/artcraft-android",
@@ -2343,6 +2403,53 @@
           "t": "Bridgey · GitHub",
           "h": "https://github.com/singeol/bridgey",
           "i": "icons/99cd2175108d.png"
+         },
+         {
+          "t": "RemotePhone · GitHub",
+          "h": "https://github.com/dpk404/remote-phone",
+          "i": "icons/99cd2175108d.png"
+         }
+        ],
+        "children": []
+       },
+       {
+        "name": "doc-scanner",
+        "path": [
+         "Bookmarks bar",
+         "phone",
+         "apps",
+         "doc-scanner"
+        ],
+        "links": [
+         {
+          "t": "FairScan",
+          "h": "https://fairscan.org/",
+          "i": "icons/b96a4b8cd4ee.png"
+         },
+         {
+          "t": "FairScan · GitHub",
+          "h": "https://github.com/pynicolas/FairScan",
+          "i": "icons/99cd2175108d.png"
+         },
+         {
+          "t": "ScanBridge · GitHub",
+          "h": "https://github.com/Chrisimx/ScanBridge",
+          "i": "icons/99cd2175108d.png"
+         },
+         {
+          "t": "OSSApps",
+          "h": "https://ossdocumentscanner.akylas.fr/",
+          "i": "icons/7b46ac3a69d7.png"
+         },
+         {
+          "t": "OSSApps · GitHub",
+          "h": "https://github.com/ossappscollective/OSS-DocumentScanner",
+          "i": "icons/99cd2175108d.png"
+         },
+         {
+          "t": "MakeACopy · GitHub",
+          "h": "https://github.com/egdels/makeacopy",
+          "i": "icons/99cd2175108d.png"
          }
         ],
         "children": []
@@ -2356,6 +2463,16 @@
          "document"
         ],
         "links": [
+         {
+          "t": "FilePipe",
+          "h": "https://bikram-agarwal.github.io/filepipe/",
+          "i": "icons/72d3c7f53f1b.png"
+         },
+         {
+          "t": "FilePipe · GitHub",
+          "h": "https://github.com/bikram-agarwal/FilePipe/",
+          "i": "icons/99cd2175108d.png"
+         },
          {
           "t": "PaperKnifePlus · GitHub",
           "h": "https://github.com/potatameister/PaperKnifePlus",
@@ -2391,6 +2508,16 @@
          {
           "t": "KingPost · GitHub",
           "h": "https://github.com/KingAlexGilbert/king-post",
+          "i": "icons/99cd2175108d.png"
+         },
+         {
+          "t": "Maglev",
+          "h": "https://harshdayal.dev/maglev",
+          "i": "icons/d6836582ec1e.png"
+         },
+         {
+          "t": "Maglev · GitHub",
+          "h": "https://github.com/Kaos599/Maglev",
           "i": "icons/99cd2175108d.png"
          },
          {
@@ -2439,6 +2566,23 @@
         "children": []
        },
        {
+        "name": "games",
+        "path": [
+         "Bookmarks bar",
+         "phone",
+         "apps",
+         "games"
+        ],
+        "links": [
+         {
+          "t": "ArrowEscape · GitHub",
+          "h": "https://github.com/sidhant947/ArrowEscape",
+          "i": "icons/99cd2175108d.png"
+         }
+        ],
+        "children": []
+       },
+       {
         "name": "image-viewer",
         "path": [
          "Bookmarks bar",
@@ -2456,6 +2600,16 @@
           "t": "Lumen · GitHub",
           "h": "https://github.com/subhashhhhhh/Lumen",
           "i": "icons/99cd2175108d.png"
+         },
+         {
+          "t": "ReFra · GitHub",
+          "h": "https://github.com/IacobIonut01/ReFra",
+          "i": "icons/99cd2175108d.png"
+         },
+         {
+          "t": "Gallery · GitHub",
+          "h": "https://github.com/googol-apps/Gallery",
+          "i": "icons/99cd2175108d.png"
          }
         ],
         "children": []
@@ -2472,6 +2626,11 @@
          {
           "t": "bkey · GitHub",
           "h": "https://github.com/snooptiger9/bkey-keyboard",
+          "i": "icons/99cd2175108d.png"
+         },
+         {
+          "t": "Expressive · GitHub",
+          "h": "https://github.com/kotlalipopus/Expressive-Keyboard",
           "i": "icons/99cd2175108d.png"
          },
          {
@@ -2521,6 +2680,11 @@
          {
           "t": "OnePlayer · GitHub",
           "h": "https://github.com/googol-apps/OnePlayer",
+          "i": "icons/99cd2175108d.png"
+         },
+         {
+          "t": "REXPlayer · GitHub",
+          "h": "https://github.com/mpvRex/REX-Player",
           "i": "icons/99cd2175108d.png"
          }
         ],
@@ -2583,13 +2747,58 @@
           "i": "icons/99cd2175108d.png"
          },
          {
+          "t": "BatStats · GitHub",
+          "h": "https://github.com/mlm-games/BatStats",
+          "i": "icons/99cd2175108d.png"
+         },
+         {
           "t": "Canta · GitHub",
           "h": "https://github.com/samolego/Canta",
           "i": "icons/99cd2175108d.png"
          },
          {
+          "t": "HiddenAlarmRevealer · GitHub",
+          "h": "https://github.com/AhmetCanArslan/HiddenAlarmRevealer",
+          "i": "icons/99cd2175108d.png"
+         },
+         {
+          "t": "RebootNya · GitHub",
+          "h": "https://github.com/daisukiKaffuChino/RebootNya",
+          "i": "icons/99cd2175108d.png"
+         },
+         {
+          "t": "Root-My-Galaxy · GitHub",
+          "h": "https://github.com/BuSung-dev/Root-My-Galaxy",
+          "i": "icons/99cd2175108d.png"
+         },
+         {
+          "t": "Root-My-Pixel · GitHub",
+          "h": "https://github.com/alex193a/Root-My-Pixel",
+          "i": "icons/99cd2175108d.png"
+         },
+         {
+          "t": "Shevery",
+          "h": "https://hmndev-tech.github.io/shevery/",
+          "i": "icons/86b87d7b61a2.png"
+         },
+         {
+          "t": "Shevery · GitHub",
+          "h": "https://github.com/HmnDev-Tech/shevery",
+          "i": "icons/99cd2175108d.png"
+         },
+         {
+          "t": "ShizuCallRecorder · GitHub",
+          "h": "https://github.com/kitsumed/ShizuCallRecorder/",
+          "i": "icons/99cd2175108d.png"
+         },
+         {
           "t": "Shizuku · GitHub",
           "h": "https://github.com/RikkaApps/Shizuku",
+          "i": "icons/99cd2175108d.png"
+         },
+         {
+          "t": "Shizuku · GitHub",
+          "h": "https://github.com/thedjchi/Shizuku",
           "i": "icons/99cd2175108d.png"
          },
          {
@@ -2618,6 +2827,80 @@
         "children": []
        },
        {
+        "name": "store",
+        "path": [
+         "Bookmarks bar",
+         "phone",
+         "apps",
+         "store"
+        ],
+        "links": [
+         {
+          "t": "F-Droid",
+          "h": "https://f-droid.org/en/",
+          "i": "icons/d13a9738a9b7.png"
+         },
+         {
+          "t": "IzzySoft",
+          "h": "https://apt.izzysoft.de/",
+          "i": "icons/b0c270e89754.png"
+         },
+         {
+          "t": "Obtainium",
+          "h": "https://apps.obtainium.imranr.dev/",
+          "i": "icons/73dee6afb74d.png"
+         },
+         {
+          "t": "Obtainium · GitHub",
+          "h": "https://github.com/ImranR98/Obtainium",
+          "i": "icons/99cd2175108d.png"
+         },
+         {
+          "t": "ObtainX · GitHub",
+          "h": "https://github.com/bikram-agarwal/ObtainX/",
+          "i": "icons/99cd2175108d.png"
+         },
+         {
+          "t": "Orion · GitHub",
+          "h": "https://github.com/RookieEnough/Orion-Store",
+          "i": "icons/99cd2175108d.png"
+         },
+         {
+          "t": "Vyxel",
+          "h": "https://nikhilkain.github.io/vyxel-apps/",
+          "i": "icons/da638349a69b.png"
+         },
+         {
+          "t": "Vyxel · GitHub",
+          "h": "https://github.com/NikhilKain/vyxel-apps",
+          "i": "icons/99cd2175108d.png"
+         }
+        ],
+        "children": []
+       },
+       {
+        "name": "tv",
+        "path": [
+         "Bookmarks bar",
+         "phone",
+         "apps",
+         "tv"
+        ],
+        "links": [
+         {
+          "t": "Tellyscope",
+          "h": "https://man15h.github.io/tellyscope/",
+          "i": "icons/26346d1d2e8a.png"
+         },
+         {
+          "t": "Tellyscope · GitHub",
+          "h": "https://github.com/man15h/tellyscope",
+          "i": "icons/99cd2175108d.png"
+         }
+        ],
+        "children": []
+       },
+       {
         "name": "utility",
         "path": [
          "Bookmarks bar",
@@ -2627,6 +2910,11 @@
         ],
         "links": [
          {
+          "t": "32steps · GitHub",
+          "h": "https://github.com/nulldio/32steps",
+          "i": "icons/99cd2175108d.png"
+         },
+         {
           "t": "AIMSICD",
           "h": "https://cellularprivacy.github.io/Android-IMSI-Catcher-Detector/",
           "i": "icons/4f53fd94e2df.png"
@@ -2634,6 +2922,21 @@
          {
           "t": "AIMSICD · GitHub",
           "h": "https://github.com/CellularPrivacy/Android-IMSI-Catcher-Detector",
+          "i": "icons/99cd2175108d.png"
+         },
+         {
+          "t": "AppLock · GitHub",
+          "h": "https://github.com/aload0/AppLock",
+          "i": "icons/99cd2175108d.png"
+         },
+         {
+          "t": "AutoPie · GitHub",
+          "h": "https://github.com/cryptrr/AutoPie",
+          "i": "icons/99cd2175108d.png"
+         },
+         {
+          "t": "BananaSplit · GitHub",
+          "h": "https://github.com/mezinster/banana_split",
           "i": "icons/99cd2175108d.png"
          },
          {
@@ -2647,13 +2950,138 @@
           "i": "icons/99cd2175108d.png"
          },
          {
-          "t": "Gallery · GitHub",
-          "h": "https://github.com/googol-apps/Gallery",
+          "t": "BugeAppMgr · GitHub",
+          "h": "https://github.com/BugeStudioTeam/Buge-App-Manager",
+          "i": "icons/99cd2175108d.png"
+         },
+         {
+          "t": "Curbox",
+          "h": "https://curbox.app/",
+          "i": "icons/00b0b5574be1.png"
+         },
+         {
+          "t": "Curbox · GitHub",
+          "h": "https://github.com/curbox-app/curbox-android",
+          "i": "icons/99cd2175108d.png"
+         },
+         {
+          "t": "Everlasting · GitHub",
+          "h": "https://github.com/hari161008/Everlasting-Android-Tweak-New-Repo",
+          "i": "icons/99cd2175108d.png"
+         },
+         {
+          "t": "FTPS · GitHub",
+          "h": "https://github.com/drweb86/dotnet-ftps-server",
+          "i": "icons/99cd2175108d.png"
+         },
+         {
+          "t": "GhostMode · GitHub",
+          "h": "https://github.com/Foxlape/GhostMode",
+          "i": "icons/99cd2175108d.png"
+         },
+         {
+          "t": "LockscreenWidgets · GitHub",
+          "h": "https://github.com/zacharee/LockscreenWidgets",
+          "i": "icons/99cd2175108d.png"
+         },
+         {
+          "t": "minimo",
+          "h": "https://minimo-video.vercel.app/",
+          "i": "icons/91f0a220a0b8.png"
+         },
+         {
+          "t": "minimo · GitHub",
+          "h": "https://github.com/minimo-pro/minimo_video",
+          "i": "icons/99cd2175108d.png"
+         },
+         {
+          "t": "Minus · GitHub",
+          "h": "https://github.com/isaacsa51/Minus",
+          "i": "icons/99cd2175108d.png"
+         },
+         {
+          "t": "NFile · GitHub",
+          "h": "https://github.com/Senzme/NFile",
+          "i": "icons/99cd2175108d.png"
+         },
+         {
+          "t": "Nocean · GitHub",
+          "h": "https://github.com/AurielSolaris/Nocean",
+          "i": "icons/99cd2175108d.png"
+         },
+         {
+          "t": "NoMoreBackground · GitHub",
+          "h": "https://github.com/adil192/no_more_background",
           "i": "icons/99cd2175108d.png"
          },
          {
           "t": "NotiFilter · GitHub",
           "h": "https://github.com/BURG3R5/NotiFilter",
+          "i": "icons/99cd2175108d.png"
+         },
+         {
+          "t": "noty",
+          "h": "https://usamaiqb.github.io/noty/",
+          "i": "icons/8dc11b35d119.png"
+         },
+         {
+          "t": "noty · GitHub",
+          "h": "https://github.com/usamaiqb/noty",
+          "i": "icons/99cd2175108d.png"
+         },
+         {
+          "t": "PairFree",
+          "h": "https://omega-destroyer.github.io/PairFree/",
+          "i": "icons/fb807412b8bc.png"
+         },
+         {
+          "t": "PairFree · GitHub",
+          "h": "https://github.com/Omega-Destroyer/PairFree",
+          "i": "icons/99cd2175108d.png"
+         },
+         {
+          "t": "PDFUnlocker · GitHub",
+          "h": "https://github.com/OpenAppex/pdfunlocker",
+          "i": "icons/99cd2175108d.png"
+         },
+         {
+          "t": "Pinned · GitHub",
+          "h": "https://github.com/ahnafnafee/pinned-calendar",
+          "i": "icons/99cd2175108d.png"
+         },
+         {
+          "t": "QRServ · GitHub",
+          "h": "https://github.com/uintdev/qrserv",
+          "i": "icons/99cd2175108d.png"
+         },
+         {
+          "t": "QuickDash",
+          "h": "https://quickdash.balajitechlab.com/",
+          "i": "icons/f3a90d0d42d7.png"
+         },
+         {
+          "t": "QuickDash · GitHub",
+          "h": "https://github.com/Balajitechlabs/quickdash",
+          "i": "icons/99cd2175108d.png"
+         },
+         {
+          "t": "Seedvault · GitHub",
+          "h": "https://github.com/seedvault-app/seedvault",
+          "i": "icons/99cd2175108d.png"
+         },
+         {
+          "t": "SimpleNotesSync · GitHub",
+          "h": "https://github.com/inventory69/simple-notes-sync",
+          "i": "icons/99cd2175108d.png"
+         },
+         {
+          "t": "SmartEdge · GitHub",
+          "h": "https://github.com/Imtiaz-Official/Smart-Edge",
+          "i": "icons/99cd2175108d.png"
+         },
+         {
+          "t": "ssJanitor · GitHub",
+          "h": "https://github.com/ShubhamJ010/ScreenshotJanitor",
           "i": "icons/99cd2175108d.png"
          },
          {
@@ -2667,6 +3095,11 @@
           "i": "icons/99cd2175108d.png"
          },
          {
+          "t": "SwiftSlate · GitHub",
+          "h": "https://github.com/Musheer360/SwiftSlate",
+          "i": "icons/99cd2175108d.png"
+         },
+         {
           "t": "Tapbar",
           "h": "https://earendel-lab.github.io/Tapbar/",
           "i": "icons/ea09e8f19b01.png"
@@ -2677,18 +3110,23 @@
           "i": "icons/99cd2175108d.png"
          },
          {
+          "t": "TextGrab · GitHub",
+          "h": "https://github.com/AhmetCanArslan/TextGrab",
+          "i": "icons/99cd2175108d.png"
+         },
+         {
+          "t": "ToolkitTiles · GitHub",
+          "h": "https://github.com/WSTxda/Toolkit-Tiles",
+          "i": "icons/99cd2175108d.png"
+         },
+         {
           "t": "Trudido · GitHub",
           "h": "https://github.com/dominikmuellr/trudido",
           "i": "icons/99cd2175108d.png"
          },
          {
-          "t": "minimo",
-          "h": "https://minimo-video.vercel.app/",
-          "i": "icons/91f0a220a0b8.png"
-         },
-         {
-          "t": "minimo · GitHub",
-          "h": "https://github.com/minimo-pro/minimo_video",
+          "t": "Zenith · GitHub",
+          "h": "https://github.com/1372Slash/Zenith",
           "i": "icons/99cd2175108d.png"
          }
         ],
@@ -2703,6 +3141,11 @@
          "video-editor"
         ],
         "links": [
+         {
+          "t": "Bunny",
+          "h": "https://bunny-editor.org/",
+          "i": "icons/9d02ba1b2b68.png"
+         },
          {
           "t": "ClearCut · GitHub",
           "h": "https://github.com/SysAdminDoc/ClearCut",
@@ -2722,11 +3165,6 @@
           "t": "LibreCuts · GitHub",
           "h": "https://github.com/tharunbirla/LibreCuts",
           "i": "icons/99cd2175108d.png"
-         },
-         {
-          "t": "Bunny",
-          "h": "https://bunny-editor.org/",
-          "i": "icons/9d02ba1b2b68.png"
          }
         ],
         "children": []
@@ -2752,6 +3190,36 @@
         "i": "icons/99cd2175108d.png"
        },
        {
+        "t": "AppMarket",
+        "h": "https://appmarket.io/",
+        "i": "icons/8c1d0c1e4398.png"
+       },
+       {
+        "t": "iPA Library",
+        "h": "https://ipalibrary.com/",
+        "i": "icons/297d9467fb30.png"
+       },
+       {
+        "t": "OpenScanner",
+        "h": "https://openscanner.app/",
+        "i": "icons/6e4a6fc80269.png"
+       },
+       {
+        "t": "OpenScanner · GitHub",
+        "h": "https://github.com/pencilresearch/OpenScanner",
+        "i": "icons/99cd2175108d.png"
+       },
+       {
+        "t": "QuickScan",
+        "h": "https://www.quickscanapp.com/",
+        "i": "icons/7b28f1446388.png"
+       },
+       {
+        "t": "ScanNow · GitHub",
+        "h": "https://github.com/WezSieTato/ScanNow",
+        "i": "icons/99cd2175108d.png"
+       },
+       {
         "t": "SideStore",
         "h": "https://sidestore.io/",
         "i": "icons/d413c716b262.png"
@@ -2762,14 +3230,9 @@
         "i": "icons/99cd2175108d.png"
        },
        {
-        "t": "AppMarket",
-        "h": "https://appmarket.io/",
-        "i": "icons/8c1d0c1e4398.png"
-       },
-       {
-        "t": "iPA Library",
-        "h": "https://ipalibrary.com/",
-        "i": "icons/297d9467fb30.png"
+        "t": "SimpleScan",
+        "h": "https://agiletortoise.com/simple-scan/",
+        "i": "icons/c6bc0243c985.png"
        }
       ],
       "children": []
@@ -2856,7 +3319,7 @@
      {
       "t": "Screenshot-Studio",
       "h": "https://www.screenshot-studio.com/editor",
-      "i": "icons/c4bb940d5591.jpg"
+      "i": "icons/c4bb940d5591.png"
      },
      {
       "t": "screenshot.rocks",
@@ -3549,6 +4012,11 @@
       "t": "Yogurt · GitHub",
       "h": "https://github.com/FrigadeHQ/yogurt",
       "i": "icons/99cd2175108d.png"
+     },
+     {
+      "t": "Winhanced",
+      "h": "https://www.winhanced.com/",
+      "i": "icons/6a1f49a38afb.png"
      }
     ],
     "children": [
@@ -4700,9 +5168,34 @@
       ],
       "links": [
        {
+        "t": "All-Tidy",
+        "h": "https://judeperera.com/all-tidy/",
+        "i": "icons/25e65abd4a25.png"
+       },
+       {
+        "t": "Dolfer",
+        "h": "https://dolfer.app/",
+        "i": "icons/dbca73d90936.png"
+       },
+       {
         "t": "Eagle",
         "h": "https://eagle.cool/",
         "i": "icons/0717b1eb6afa.png"
+       },
+       {
+        "t": "Freeter",
+        "h": "https://freeter.io/",
+        "i": "icons/60b7962357d7.png"
+       },
+       {
+        "t": "Freeter · GitHub",
+        "h": "https://github.com/FreeterApp/Freeter",
+        "i": "icons/99cd2175108d.png"
+       },
+       {
+        "t": "SortSage",
+        "h": "https://enlightpixel.gumroad.com/l/xopsr",
+        "i": "icons/3e19ab458206.png"
        },
        {
         "t": "TagSpaces",
@@ -5136,6 +5629,11 @@
         "t": "WinfrGUI",
         "h": "https://www.winfr.org/",
         "i": "icons/231dbf69bc8a.png"
+       },
+       {
+        "t": "WinfrPro · GitHub",
+        "h": "https://github.com/kil0bit-kb/winfr-pro",
+        "i": "icons/99cd2175108d.png"
        }
       ],
       "children": []
@@ -6736,6 +7234,11 @@
         "t": "NoteCraft",
         "h": "https://notecraft.cloud/",
         "i": "icons/5f0f615f0e70.png"
+       },
+       {
+        "t": "SimpleNotesDesktop · GitHub",
+        "h": "https://github.com/inventory69/simple-notes-desktop",
+        "i": "icons/99cd2175108d.png"
        }
       ],
       "children": []
@@ -6922,32 +7425,6 @@
         "t": "NextcloudOffice",
         "h": "https://nextcloud.com/office/",
         "i": "icons/a82f2ff7cb64.png"
-       }
-      ],
-      "children": []
-     },
-     {
-      "name": "organizer",
-      "path": [
-       "Bookmarks bar",
-       "soft.w",
-       "organizer"
-      ],
-      "links": [
-       {
-        "t": "All-Tidy",
-        "h": "https://judeperera.com/all-tidy/",
-        "i": "icons/25e65abd4a25.png"
-       },
-       {
-        "t": "Freeter",
-        "h": "https://freeter.io/",
-        "i": "icons/60b7962357d7.png"
-       },
-       {
-        "t": "Freeter · GitHub",
-        "h": "https://github.com/FreeterApp/Freeter",
-        "i": "icons/99cd2175108d.png"
        }
       ],
       "children": []
@@ -8273,6 +8750,56 @@
         "t": "Discord",
         "h": "https://discord.com/",
         "i": "icons/1f91556fe059.png"
+       },
+       {
+        "t": "Rocket.Chat",
+        "h": "https://rocketchat.com/",
+        "i": "icons/0149f2a3a445.png"
+       },
+       {
+        "t": "Rocket.Chat · GitHub",
+        "h": "https://github.com/RocketChat/Rocket.Chat",
+        "i": "icons/99cd2175108d.png"
+       },
+       {
+        "t": "Mattermost",
+        "h": "https://mattermost.com/",
+        "i": "icons/a3f80803e7a5.png"
+       },
+       {
+        "t": "Mattermost · GitHub",
+        "h": "https://github.com/mattermost/mattermost",
+        "i": "icons/99cd2175108d.png"
+       },
+       {
+        "t": "Element",
+        "h": "https://element.io/en",
+        "i": "icons/4ffe5875922a.png"
+       },
+       {
+        "t": "Element · GitHub",
+        "h": "https://github.com/element-hq",
+        "i": "icons/99cd2175108d.png"
+       },
+       {
+        "t": "SpacebarChat",
+        "h": "https://spacebar.chat/",
+        "i": "icons/a6941eea48cd.png"
+       },
+       {
+        "t": "SpacebarChat · GitHub",
+        "h": "https://github.com/spacebarchat/server",
+        "i": "icons/99cd2175108d.png"
+       },
+       {
+        "t": "Fluxer",
+        "h": "https://fluxer.com/",
+        "i": "icons/9881d8a82da0.png"
+       },
+       {
+        "t": "Fluxer · GitHub",
+        "h": "https://github.com/fluxerapp/fluxer",
+        "i": "icons/99cd2175108d.png"
        }
       ],
       "children": []
@@ -8618,16 +9145,6 @@
        {
         "t": "Brie.fi/ng · GitHub",
         "h": "https://github.com/holtwick/briefing",
-        "i": "icons/99cd2175108d.png"
-       },
-       {
-        "t": "Element",
-        "h": "https://element.io/en",
-        "i": "icons/4ffe5875922a.png"
-       },
-       {
-        "t": "Element · GitHub",
-        "h": "https://github.com/element-hq",
         "i": "icons/99cd2175108d.png"
        },
        {
@@ -9086,6 +9603,16 @@
        {
         "t": "ZSvirt · GitHub",
         "h": "https://github.com/zsvirt/zsvirt",
+        "i": "icons/99cd2175108d.png"
+       },
+       {
+        "t": "WSA-Next",
+        "h": "https://kvc.pl/wsa-next",
+        "i": "icons/10a441c55e76.png"
+       },
+       {
+        "t": "WSA-Next · GitHub",
+        "h": "https://github.com/wesmar/wsa-next",
         "i": "icons/99cd2175108d.png"
        }
       ],
@@ -10095,11 +10622,6 @@
     ],
     "links": [
      {
-      "t": "knaben",
-      "h": "https://knaben.info/",
-      "i": "icons/0b7730d43eff.png"
-     },
-     {
       "t": "r/Android",
       "h": "https://www.reddit.com/r/Android/",
       "i": "icons/e3c04a783dae.png"
@@ -10142,6 +10664,11 @@
      {
       "t": "r/freesoftware",
       "h": "https://www.reddit.com/r/freesoftware/",
+      "i": "icons/e3c04a783dae.png"
+     },
+     {
+      "t": "r/GreatOSINT",
+      "h": "https://www.reddit.com/r/GreatOSINT/",
       "i": "icons/e3c04a783dae.png"
      },
      {
@@ -11150,6 +11677,11 @@
         "t": "MacWhisper",
         "h": "https://www.macwhisper.com/",
         "i": "icons/031e205a2a9f.png"
+       },
+       {
+        "t": "TidyBar",
+        "h": "https://tidy.bar/",
+        "i": "icons/11e49cb6542a.png"
        }
       ],
       "children": []
@@ -11195,9 +11727,19 @@
     ],
     "links": [
      {
-      "t": "OpenSnitch · GitHub",
-      "h": "https://github.com/evilsocket/opensnitch",
+      "t": "Cockpit",
+      "h": "https://cockpit-project.org/",
+      "i": "icons/ce5f73e0beb3.png"
+     },
+     {
+      "t": "Cockpit · GitHub",
+      "h": "https://github.com/cockpit-project/cockpit",
       "i": "icons/99cd2175108d.png"
+     },
+     {
+      "t": "LXC",
+      "h": "https://linuxcontainers.org/",
+      "i": "icons/e29367323a41.png"
      },
      {
       "t": "LXC · GitHub",
@@ -11205,9 +11747,39 @@
       "i": "icons/99cd2175108d.png"
      },
      {
-      "t": "LXC",
-      "h": "https://linuxcontainers.org/",
-      "i": "icons/e29367323a41.png"
+      "t": "OpenSnitch · GitHub",
+      "h": "https://github.com/evilsocket/opensnitch",
+      "i": "icons/99cd2175108d.png"
+     },
+     {
+      "t": "PatchMon",
+      "h": "https://patchmon.net/",
+      "i": "icons/b68ab22b1289.png"
+     },
+     {
+      "t": "PatchMon · GitHub",
+      "h": "https://github.com/PatchMon/PatchMon",
+      "i": "icons/99cd2175108d.png"
+     },
+     {
+      "t": "OpenXplorer",
+      "h": "https://openxplorer.app/",
+      "i": "icons/6759a950389f.png"
+     },
+     {
+      "t": "OpenXplorer · GitHub",
+      "h": "https://github.com/AKolenda/openxplorer",
+      "i": "icons/99cd2175108d.png"
+     },
+     {
+      "t": "Lima",
+      "h": "https://lima-vm.io/",
+      "i": "icons/0b510d7321f9.png"
+     },
+     {
+      "t": "Lima · GitHub",
+      "h": "https://github.com/lima-vm/lima",
+      "i": "icons/99cd2175108d.png"
      }
     ],
     "children": []
@@ -11391,6 +11963,168 @@
      }
     ],
     "children": []
+   },
+   {
+    "name": "nas",
+    "path": [
+     "Bookmarks bar",
+     "nas"
+    ],
+    "links": [
+     {
+      "t": "HexOS",
+      "h": "https://hexos.com/",
+      "i": "icons/670ba39edee3.png"
+     },
+     {
+      "t": "TrueNAS",
+      "h": "https://www.truenas.com/truenas-community-edition/",
+      "i": "icons/d53bf87f9277.png"
+     },
+     {
+      "t": "TrueNAS · GitHub",
+      "h": "https://github.com/truenas",
+      "i": "icons/99cd2175108d.png"
+     },
+     {
+      "t": "openmediavault",
+      "h": "https://openmediavault.org/",
+      "i": "icons/4066821974cb.png"
+     },
+     {
+      "t": "openmediavault · GitHub",
+      "h": "https://github.com/openmediavault/openmediavault/",
+      "i": "icons/99cd2175108d.png"
+     },
+     {
+      "t": "ZimaOS",
+      "h": "https://www.zimaspace.com/zimaos",
+      "i": "icons/b42478d76a40.png"
+     },
+     {
+      "t": "umbrelOS",
+      "h": "https://umbrel.com/umbrelos",
+      "i": "icons/a4f1edacd091.png"
+     },
+     {
+      "t": "MOS",
+      "h": "https://mos-official.net/en/",
+      "i": "icons/f3a54da0e1e0.png"
+     },
+     {
+      "t": "MOS · GitHub",
+      "h": "https://github.com/mos-nas",
+      "i": "icons/99cd2175108d.png"
+     },
+     {
+      "t": "Unraid",
+      "h": "https://unraid.net/",
+      "i": "icons/6bbd24bb30d5.png"
+     },
+     {
+      "t": "XigmaNAS",
+      "h": "https://xigmanas.com/xnaswp/",
+      "i": "icons/70c4861eb1cf.png"
+     },
+     {
+      "t": "Rockstor",
+      "h": "https://rockstor.com/",
+      "i": "icons/cf8b551bce8f.png"
+     },
+     {
+      "t": "EasyNAS",
+      "h": "https://www.easynas.org/",
+      "i": "icons/233b329856c4.png"
+     },
+     {
+      "t": "SnapRAID",
+      "h": "https://www.snapraid.it/",
+      "i": "icons/07f67ff60b5d.png"
+     }
+    ],
+    "children": [
+     {
+      "name": "proxy",
+      "path": [
+       "Bookmarks bar",
+       "nas",
+       "proxy"
+      ],
+      "links": [
+       {
+        "t": "Traefik",
+        "h": "https://traefik.io/traefik",
+        "i": "icons/679d2a39497d.png"
+       },
+       {
+        "t": "Traefik · GitHub",
+        "h": "https://github.com/traefik/traefik",
+        "i": "icons/99cd2175108d.png"
+       },
+       {
+        "t": "nginx",
+        "h": "https://nginx.org/",
+        "i": "icons/1c6e9c35a47d.png"
+       },
+       {
+        "t": "nginx · GitHub",
+        "h": "https://github.com/nginx/nginx",
+        "i": "icons/99cd2175108d.png"
+       },
+       {
+        "t": "Caddy",
+        "h": "https://caddyserver.com/",
+        "i": "icons/c0e2c94e4587.png"
+       },
+       {
+        "t": "Caddy · GitHub",
+        "h": "https://github.com/caddyserver/caddy/",
+        "i": "icons/99cd2175108d.png"
+       },
+       {
+        "t": "PangolinProxy",
+        "h": "https://pangolin.net/reverse-proxy",
+        "i": "icons/9d0d3512ef63.png"
+       },
+       {
+        "t": "NginxProxyMgr",
+        "h": "https://nginxproxymanager.com/",
+        "i": "icons/13135a04c088.png"
+       },
+       {
+        "t": "NginxProxyMgr · GitHub",
+        "h": "https://github.com/NginxProxyManager/nginx-proxy-manager",
+        "i": "icons/99cd2175108d.png"
+       },
+       {
+        "t": "HAProxy",
+        "h": "https://www.haproxy.org/",
+        "i": "icons/722290d60f76.png"
+       },
+       {
+        "t": "HAProxy · GitHub",
+        "h": "https://github.com/haproxy",
+        "i": "icons/99cd2175108d.png"
+       },
+       {
+        "t": "Pingora · GitHub",
+        "h": "https://github.com/DDULDDUCK/pingora-proxy-manager",
+        "i": "icons/99cd2175108d.png"
+       },
+       {
+        "t": "Tinyproxy",
+        "h": "https://tinyproxy.github.io/",
+        "i": "icons/ed52adc7068d.png"
+       },
+       {
+        "t": "Tinyproxy · GitHub",
+        "h": "https://github.com/tinyproxy/tinyproxy",
+        "i": "icons/99cd2175108d.png"
+       }
+      ],
+      "children": []
+     }
+    ]
    }
   ]
  }

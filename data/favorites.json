@@ -1,9 +1,9 @@
 {
  "id": "favorites",
  "title": "Edge Favorites",
- "updated": "2026-12-16 15:48 UTC",
+ "updated": "2026-12-17 04:29 UTC",
  "source": "favorites.html",
- "links": 2728,
+ "links": 2729,
  "tree": {
   "name": "",
   "path": [],
@@ -3371,6 +3371,11 @@
         "t": "nailinit",
         "h": "https://nailin.it/",
         "i": "icons/c786bed6f62a.png"
+       },
+       {
+        "t": "Jahn",
+        "h": "https://jahnbeauty.com/",
+        "i": "icons/d9230aa81e2b.png"
        }
       ],
       "children": []
